@@ -111,7 +111,7 @@
     <p>Like all Kitefold apps, it's built on Atlassian Forge and runs inside the same Atlassian cloud as your Confluence site. Kitefold has no servers of its own, and the app makes no calls to any service outside Atlassian.</p>
 
     <h3>What it reads</h3>
-    <p>To build its index, the app reads Confluence as the app itself (not as any person), in the spaces it's allowed to read: each page's and blog post's title, space, status and short link, and the links in its content; the list of spaces; and each attachment's file name, size and the page it's on, plus which image a page uses as its header. It reads page content only to find the links in it; the text itself is not kept. Spaces an admin leaves out on the Settings tab aren't read at all. When a page or blog post changes, Confluence tells the app, and it reads that one item again.</p>
+    <p>To build its index, the app reads Confluence as the app itself (not as any person), in the spaces it's allowed to read: each page's and blog post's title, space, status and short link, each page's parent page, and the links in its content; the list of spaces; and each attachment's file name, size and the page it's on, plus which image a page uses as its header. It reads page content only to find the links in it; the text itself is not kept. Spaces an admin leaves out on the Settings tab aren't read at all. When a page or blog post changes, Confluence tells the app, and it reads that one item again.</p>
     <p>Before showing anything, such as a list row, a page title or a “Linked from” count, the app checks with Confluence <b>as the person viewing it</b>, and leaves out anything they can't open. The Stale pages list is a Confluence search made as that person, and isn't stored.</p>
 
     <h3>What it changes</h3>
@@ -122,11 +122,11 @@
     <h3>What it stores</h3>
     <p>In Atlassian's Forge storage for the app:</p>
     <ul>
-      <li>for each page and blog post: its id, title, space, status, short-link code and the targets of its links (page titles, ids, file names and link addresses), and for blog posts the date they were posted</li>
+      <li>for each page and blog post: its id, title, space, status, short-link code, for pages the id of their parent page, and the targets of its links (page titles, ids, file names and link addresses), and for blog posts the date they were posted</li>
       <li>for each file: its id, file name, size, status and the page it's on</li>
       <li>for each space: its id, key, name and homepage</li>
       <li>which pages link to each page (ids only), and the latest report: totals and the lists shown on the admin page</li>
-      <li>settings chosen by admins: old server addresses, spaces left out, pages marked “not an orphan”, the stale pages age and the Attachments macro choice</li>
+      <li>settings chosen by admins: old server addresses, spaces left out, pages left out (their ids, titles and space keys, and whether the pages under them are left out too), pages marked “not an orphan”, the stale pages age and the Attachments macro choice</li>
       <li>the ids of pages and files archived or moved to the trash through the app, until the next full index</li>
       <li>indexing progress and daily usage counters (numbers only)</li>
       <li>two times for the one-time review request on the admin page: when an admin first saw a finished report, and when someone dismissed the request</li>

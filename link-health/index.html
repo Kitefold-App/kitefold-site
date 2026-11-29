@@ -160,7 +160,7 @@
           <tr><td>Orphans</td><td>Pages that no other page or blog post links to. Space homepages aren't included, and the page tree doesn't count as a link, so an orphan may still be easy to find. Mark pages that are meant to be reached another way as <b>Not an orphan</b>.</td></tr>
           <tr><td>Unused files</td><td>Files that no page or blog post shows or links to, largest first, with their sizes. A page's header image counts as used. Files on a page with the <b>Attachments</b> macro count as used too, unless you press <b>List them too</b>.</td></tr>
           <tr><td>Stale pages</td><td>Pages nobody has edited for the chosen time (1, 3, 6, 12 or 24 months), oldest first. This list comes straight from Confluence search each time, as you.</td></tr>
-          <tr><td>Settings</td><td>Spaces to leave out, and the index: when it was last built, and <b>Build index</b> to rebuild it now.</td></tr>
+          <tr><td>Settings</td><td>Spaces and pages to leave out, and the index: when it was last built, and <b>Build index</b> to rebuild it now.</td></tr>
         </tbody>
       </table>
     </div>
@@ -185,6 +185,7 @@
     <h3 id="settings">5. Settings and the index</h3>
     <ul>
       <li><b>Spaces to leave out:</b> choose spaces you don't want to clean up, such as templates, Atlassian's sample content or old archives. From the next index they aren't read at all: nothing in them is listed, links into them show as “can't check” rather than broken, and links from them don't count.</li>
+      <li><b>Pages to leave out:</b> press <b>Leave out page</b> on a row of the Broken links, Old server links, Orphans or Unused files list to stop that page being reported, and tick <b>Also leave out the pages under it</b> to include the pages below it in the page tree. Nothing on a left-out page is listed: its broken and old server links, its unused files, and the page itself as an orphan or a stale page. Its own links still count, so pages it links to aren't called orphans. Left-out pages are listed on the Settings tab, where <b>Put back</b> reports them again. Up to 200 pages.</li>
       <li><b>How fresh the reports are:</b> page edits reach the reports within about 15 minutes (on sites over 100,000 pages, within about an hour). The whole site is re-indexed overnight when pages have changed, and at least once a week (once a week on sites over 20,000 pages), which also picks up deleted pages and new files.</li>
       <li><b>Build index</b> rebuilds the index now, for example after leaving spaces out or adding them back.</li>
     </ul>
@@ -211,7 +212,7 @@
 
     <details>
       <summary>A page is listed as an orphan, but people can find it</summary>
-      <p>Only links count. Pages reached through the page tree, or listed by macros that build their list automatically (such as <b>Children display</b> or <b>Content by label</b>), have no link pointing to them. Mark them as <b>Not an orphan</b>, or leave out spaces full of them.</p>
+      <p>Only links count. Pages reached through the page tree, or listed by macros that build their list automatically (such as <b>Children display</b> or <b>Content by label</b>), have no link pointing to them. Mark them as <b>Not an orphan</b>, leave out the page above them with <b>Leave out page</b> and <b>Also leave out the pages under it</b>, or leave out spaces full of them.</p>
     </details>
 
     <details>
@@ -231,7 +232,7 @@
 
     <details id="uninstall">
       <summary>What happens if we uninstall the app?</summary>
-      <p>Atlassian deletes what the app has stored on your site, its settings (the old server address, the spaces you left out, the pages you marked <b>Not an orphan</b> and the other choices on its tabs) and its link index, under its retention rules for Forge apps. Nothing in Confluence itself changes. If you install the app again within 21 days, Atlassian can restore the stored data, settings included; after that it starts fresh, builds a new index straight away, and you'll need to enter your settings again. Either way the index is brought up to date on its next run. Updates from us never touch your settings.</p>
+      <p>Atlassian deletes what the app has stored on your site, its settings (the old server address, the spaces and pages you left out, the pages you marked <b>Not an orphan</b> and the other choices on its tabs) and its link index, under its retention rules for Forge apps. Nothing in Confluence itself changes. If you install the app again within 21 days, Atlassian can restore the stored data, settings included; after that it starts fresh, builds a new index straight away, and you'll need to enter your settings again. Either way the index is brought up to date on its next run. Updates from us never touch your settings.</p>
     </details>
 
     <h3 id="support">8. Contact support</h3>
