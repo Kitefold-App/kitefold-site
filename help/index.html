@@ -89,6 +89,7 @@
       <li>If you change the macro's settings, press <b>Save settings</b> so the next digest uses them.</li>
       <li>Digests post once on the chosen day (days run on UTC). Pressing <b>Post one now</b> counts as that day's post.</li>
       <li>Add an <b>All-Spaces Task Report</b> set to <b>Me</b> on the same page: each digest links back to it, so people can go straight to their own list.</li>
+      <li>Anyone who can see the digest page can press <b>Stop mentioning me</b> under its settings to be left out of every weekly digest on the site. <b>Include me again</b> undoes it.</li>
     </ul>
 
     <h2 id="faq">5. Common questions</h2>
@@ -133,12 +134,18 @@
 
     <details>
       <summary>Does the app copy or store our tasks?</summary>
-      <p>No. Tasks are read from Confluence when the report loads and aren't saved anywhere. The only thing the app stores is each weekly digest's settings. The app runs on Atlassian Forge and sends nothing outside Atlassian. See the <a href="../privacy/">privacy policy</a> for the details.</p>
+      <p>No. Tasks are read from Confluence when the report loads and aren't saved anywhere. The only things the app stores are each weekly digest's settings and a small note for anyone who pressed <b>Stop mentioning me</b> on a digest page. The app runs on Atlassian Forge and sends nothing outside Atlassian. See the <a href="../privacy/">privacy policy</a> for the details.</p>
     </details>
 
     <details>
       <summary>The report says the licence isn't active</summary>
       <p>The app needs an active licence on your site (it's free for sites with up to 10 users). A Confluence admin can check or renew it in Confluence under <b>Apps</b> → <b>Manage apps</b>.</p>
+    </details>
+
+    <details id="digest-opt-out">
+      <summary>Can I stop being @mentioned in the weekly digest?</summary>
+      <p>Yes. Open a page that has the <b>Weekly task digest</b> macro, and press <b>Stop mentioning me</b> under the digest's settings. From the next digest on, you won't be listed or @mentioned in any weekly digest on that Confluence site, so Confluence won't email you about it. <b>Include me again</b> undoes it. Digests already posted aren't changed.</p>
+      <p>Anyone who can see the page can do this for themselves; nobody can do it for someone else. Your own tasks are still in the report. The button shows while the digest is on. What the app keeps for this is described in the <a href="../privacy/">privacy policy</a>.</p>
     </details>
 
     <details>
