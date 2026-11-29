@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to archive pages in Confluence Cloud: one page, many pages, or everything a search finds | Kitefold</title>
+<meta name="description" content="How to archive a page, a page with its children, many pages at once and a whole space in Confluence Cloud, which plans can do what, how to restore them, and how to archive every page a search finds across spaces.">
+<link rel="canonical" href="https://kitefold.app/guides/archive-pages-in-confluence/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../menu.js"></script>
+<meta property="og:title" content="How to archive pages in Confluence Cloud: one page, many pages, or everything a search finds | Kitefold">
+<meta property="og:description" content="How to archive a page, a page with its children, many pages at once and a whole space in Confluence Cloud, which plans can do what, how to restore them, and how to archive every page a search finds across spaces.">
+<meta property="og:url" content="https://kitefold.app/guides/archive-pages-in-confluence/">
+<meta property="og:type" content="article">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="../../">Home</a><a href="../../task-report/">Task Report</a><a href="../../link-health/">Link Health</a><a href="../../query-bulk/">Query &amp; Bulk</a><a href="../../mermaid/">Mermaid</a><a href="../../guides/" aria-current="page">Guides</a><a href="../../help/">Help</a><a href="../../privacy/">Privacy</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="doc">
+  <div class="wrap">
+    <span class="eyebrow"><a href="../">Guides</a></span>
+    <h1>How to archive pages in Confluence Cloud: one page, many pages, or everything a search finds</h1>
+    <p class="lead">Archiving moves a page out of its space's page tree into the space's archive. It isn't deleted: links to it still work, and you can restore it whenever you like. Confluence Cloud archives one page (with its child pages, if you choose) on Standard, Premium and Enterprise. Archiving many pages at once is Premium and Enterprise only, one space at a time. Confluence Free doesn't include page archiving.</p>
+
+    <h2 id="what-it-does">What archiving does</h2>
+    <ul>
+      <li><b>Out of the way, not gone.</b> The page leaves the page tree and quick search. Advanced search can still include it, and links to it keep working, with an <b>Archived</b> label at the top of the page.</li>
+      <li><b>Read-only.</b> Nobody can edit, comment on, move or copy an archived page. Labels, watching, version history and export still work.</li>
+      <li><b>One archive per space.</b> Each space keeps its own list of archived content; there's no site-wide list.</li>
+      <li><b>Who can archive:</b> anyone can archive pages they created, as long as they can view the space. To archive other people's pages you need the space's <b>Archive</b> permission, which space admins give in <b>Space settings</b> &rarr; <b>Space access</b>. That permission covers every page you can view in the space, even one restricted from editing.</li>
+    </ul>
+
+    <h2 id="one-page">Archive one page (and its child pages)</h2>
+    <ol>
+      <li>Open the page and select <b>&bull;&bull;&bull;</b> (More actions) at the top right.</li>
+      <li>Choose <b>Archive and delete</b>, then <b>Archive</b>. You can also hover over the page in the sidebar's content tree and use its <b>&bull;&bull;&bull;</b> menu.</li>
+      <li>If the page has child pages, choose whether to archive them too. It's all or nothing: every child page you're allowed to archive goes with it, and any you can't archive stay in the page tree and move up a level.</li>
+      <li>Add a note saying why, if you like, and select <b>Archive</b>. If you archive a page someone else created, Confluence emails them.</li>
+    </ol>
+
+    <h2 id="many-pages">Archive many pages at once (Premium and Enterprise)</h2>
+    <ol>
+      <li>In the sidebar, select <b>&bull;&bull;&bull;</b> next to the space name, then <b>Space settings</b> &rarr; <b>Content manager</b>.</li>
+      <li>Narrow the list with its filters (<b>Last active</b>, <b>Owner</b>, <b>Status</b>, <b>Label</b> and more) or search by title.</li>
+      <li>Tick the pages and choose <b>Archive</b>. Ticking a page ticks its child pages too. Atlassian's limit is 500 items at a time.</li>
+    </ol>
+    <p>Only space admins can use the Content manager. On Confluence Standard it still opens and you can filter the list, but it asks you to upgrade to Premium before it archives anything (we checked this on our Standard test site in November 2026).</p>
+
+    <h2 id="space">Archive a whole space</h2>
+    <ol>
+      <li>In the sidebar, select <b>&bull;&bull;&bull;</b> next to the space name, then <b>Archive space</b>.</li>
+      <li>Select <b>Archive space</b>, then <b>Archive</b> to confirm.</li>
+    </ol>
+    <p>An archived space drops out of the space directory, quick navigation and activity feeds, but its pages aren't archived one by one: they stay reachable by link and can still be edited by people with permission. To bring it back, go to <b>Spaces</b> &rarr; <b>View all spaces</b>, filter by <b>Archived</b>, open the space's <b>&bull;&bull;&bull;</b> &rarr; <b>Space settings</b> &rarr; <b>General</b> &rarr; <b>Archive space</b>, and select <b>Restore</b>.</p>
+
+    <h2 id="restore">Find and restore archived pages</h2>
+    <ol>
+      <li>Go to the space's <b>Space settings</b> &rarr; <b>Content</b> &rarr; <b>Archived</b>. The list shows each page's title, when it was archived, who archived it and any note.</li>
+      <li>On a row, select <b>&bull;&bull;&bull;</b> &rarr; <b>Restore</b>. The page goes back into the space's page tree, editable again. The same menu has <b>Delete</b> and <b>Add note</b>.</li>
+    </ol>
+    <p>You can also open an archived page and restore it from the banner at the top.</p>
+
+    <h3>Where it falls short</h3>
+    <ul>
+      <li><b>Many pages at once needs Premium or Enterprise.</b> On Standard, every page is archived by hand.</li>
+      <li><b>One space at a time.</b> The Content manager works inside a single space, so tidying old pages across a site means repeating it in every space.</li>
+      <li><b>You pick from its filters, not any search.</b> There's no way to archive, say, every page labelled <code>retired</code> that nobody has edited in two years, across all spaces, in one go.</li>
+    </ul>
+
+    <h2 id="with-the-app">Archive everything a search finds with Query &amp; Bulk Actions</h2>
+    <ol>
+      <li>A Confluence admin installs <b>Query &amp; Bulk Actions</b>; anyone can then open it from the <b>Apps</b> menu.</li>
+      <li>Find the pages with any search, across as many spaces as you like, using the builder, CQL or <b>Ask in plain English</b>. For example: <code>type = page AND label = "archive-me"</code>, or <code>type = page AND space in ("OLD", "PROJ") AND lastmodified &lt; now("-24M")</code>.</li>
+      <li>Tick the results or press <b>Select all</b>, choose <b>Archive pages (no undo in the app)</b> and press <b>Preview</b>. A yellow box lists what will be archived, and you tick <b>I understand these pages move to the space archive</b> before the button works.</li>
+      <li>Confirm. Each page is archived as you, and every row gets its own result with a link to the archived page.</li>
+    </ol>
+    <ul>
+      <li><b>Up to 300 pages a run,</b> pages only (not blog posts or files).</li>
+      <li><b>It works on Standard too.</b> Premium and Enterprise sites archive the whole run as one Confluence job; Standard sites archive one page at a time, so it takes a little longer, and <b>Stop</b> works between pages. It doesn't work on Confluence Free, which has no page archiving.</li>
+      <li><b>Confluence's rules apply.</b> The app archives exactly what you could archive by hand, and refuses the rest.</li>
+      <li><b>No undo in the app.</b> Restore pages in Confluence, from the space's <b>Archived</b> list or the page itself.</li>
+    </ul>
+    <figure style="margin:1.6em 0">
+      <img src="../img/qb-archive-preview.webp" width="1164" height="658" loading="lazy" alt="The bulk bar with Archive pages chosen: a yellow warning that archiving can't be undone in the app, the two ticked pages listed, and an unticked box saying I understand these pages move to the space archive" style="display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)">
+      <figcaption class="caption">Archiving two pages from a search: the app asks for a tick before anything moves. Made-up demo data.</figcaption>
+    </figure>
+    <div class="note">
+      <p><b>Disclosure:</b> Kitefold makes Query &amp; Bulk Actions, so we're not neutral. Archiving by hand is free and fine for a few pages, and on Premium or Enterprise the Content manager archives many pages within one space.</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://marketplace.atlassian.com/apps/3669018913?hosting=cloud&amp;utm_source=kitefold.app&amp;utm_medium=referral&amp;utm_campaign=archive-guide">Get it on the Marketplace</a>
+      <a class="btn btn-ghost" href="../../query-bulk/#archive">Read the help</a>
+      <span class="faint">Free for up to 10 users</span>
+    </div>
+
+    <h2 id="related">Related guides</h2>
+    <ul>
+      <li><a href="../confluence-cleanup-cql/">Confluence clean-up searches with CQL, and what CQL can’t find</a></li>
+      <li><a href="../bulk-add-labels-in-confluence/">How to add labels to many Confluence pages at once</a></li>
+      <li><a href="../orphan-pages-in-confluence/">How to find orphan pages in Confluence</a></li>
+      <li><a href="../confluence-cql-cheat-sheet/">Confluence CQL cheat sheet</a></li>
+    </ul>
+    <p class="faint">Checked against Atlassian's documentation and Confluence Cloud in November 2026, on our test site. Confluence changes often; if something here no longer matches what you see, email <a href="mailto:support@kitefold.app">support@kitefold.app</a> and we'll update it.</p>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+      <p style="margin-top:10px">Small, careful apps for Confluence Cloud.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <p><a href="../../task-report/">All-Spaces Task Report</a></p>
+      <p><a href="../../link-health/">Link Health &amp; Cleanup</a></p>
+      <p><a href="../../query-bulk/">Query &amp; Bulk Actions</a></p>
+      <p><a href="../../mermaid/">Mermaid by Kitefold</a></p>
+      <p><a href="../../guides/">Confluence guides</a></p>
+      <p><a href="../../guides/confluence-link-checker/">Free link checker</a></p>
+      <p><a href="../../help/">Help and FAQ</a></p>
+      <p><a href="../../support/">Support and service levels</a></p>
+      <p><a href="../../privacy/">Privacy policy</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Support: <a href="mailto:support@kitefold.app">support@kitefold.app</a></p>
+      <p>General: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a></p>
+      
+    </div>
+    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Kitefold is not affiliated with or endorsed by Atlassian.</p>
+  </div>
+</footer>
+</body>
+</html>
