@@ -160,11 +160,19 @@
     <p>There are three ways to write a search, and you can switch between them:</p>
     <ul>
       <li><b>Ask in plain English:</b> type what you're looking for and press <b>Write the search</b>. The app fills in the builder (or the CQL box) and describes the search in one line. Nothing runs until you press <b>Run</b>.</li>
-      <li><b>Build a search:</b> pick spaces, types, labels, people, dates, words in the title or text, or a page to search under.</li>
+      <li><b>Build a search:</b> pick spaces, types, labels (or <a href="#no-labels">no labels at all</a>), people, dates, words in the title or text, or a page to search under.</li>
       <li><b>CQL:</b> type Confluence Query Language yourself, for anything the builder doesn't offer. <code>currentUser()</code> works here. See the <a href="../guides/confluence-cql-cheat-sheet/">CQL cheat sheet</a> for fields, dates and examples. When you edit the CQL by hand, the builder switches off until you press <b>Reset to builder</b>.</li>
     </ul>
     <p>Results show only what you're allowed to see. Choose the columns (title, type, space, dates, people, labels, version, parent, file size), the number of rows, and sort by clicking a column heading. <b>Export CSV</b> saves the results to a file, up to 10,000 rows.</p>
     <p>If you change the search after running it, the page says so, and ticking and bulk changes wait until you press <b>Run</b> again, so a change never goes to results you no longer mean.</p>
+
+    <p id="no-labels"><b>Pages with no labels.</b> Confluence's search can't find content without labels, so the app checks for you. In the builder, choose the label rule <b>Has no labels at all (checked by the app)</b>; in the CQL box, write <code>label is EMPTY</code> as a condition of its own, for example <code>space = "DOCS" AND type = page AND label is EMPTY</code>.</p>
+    <ul>
+      <li>The app reads the search's results with their labels and keeps the ones with none, checking <b>up to 2,000 results</b>. The count line says how many it checked; for a bigger search, narrow it (by space or date, say) and run each part. <b>Stop</b> keeps what was checked so far.</li>
+      <li>Only shared labels count: a personal <code>my:</code> label, which only its owner can see, doesn't.</li>
+      <li>Paging, <b>Select all</b>, <b>Export CSV</b> and <b>Export to Markdown</b> use the list it found. After a bulk change it checks again, so pages you've just labelled drop out.</li>
+      <li>Join it to the rest with AND, put any OR inside brackets, and leave out <code>label =</code> and <code>label in</code>. It works on this page only, not in the <b>Query results</b> macro.</li>
+    </ul>
 
     <h3 id="plain-english">3. Ask in plain English and AI</h3>
     <ul>

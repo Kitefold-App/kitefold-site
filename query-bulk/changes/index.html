@@ -32,6 +32,12 @@
 
     <!-- New releases go at the top: copy an <h2> and its list. -->
 
+    <h2 id="2026-11-30-no-labels">30 November 2026: find pages with no labels</h2>
+    <ul>
+      <li><b>Has no labels.</b> A new label rule in the builder, <b>Has no labels at all (checked by the app)</b>, finds the pages, blog posts and files without labels, something Confluence's own search can't do. In the CQL box it's written <code>label is EMPTY</code>. The app checks up to 2,000 results a search and says how many it checked. See <a href="../#no-labels">how it works</a>.</li>
+      <li><b>Then label them.</b> Select all, add labels, Export CSV and Export to Markdown all work on the list it finds, and after a bulk change it checks again.</li>
+    </ul>
+
     <h2 id="2026-11-20-markdown">20 November 2026: Export to Markdown</h2>
     <ul>
       <li><b>Export the pages a search finds to Markdown.</b> A new action in the bulk bar, <b>Export to Markdown (download a zip)</b>, saves the ticked pages and blog posts as Markdown files in a zip on your computer: one folder per space, a short header at the top of each file, and <code>export-report.md</code> listing anything that didn't convert. Pick the pages by any search, such as a label, a space, a date or a saved search.</li>
