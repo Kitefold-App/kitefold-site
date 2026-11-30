@@ -32,6 +32,14 @@
 
     <!-- New releases go at the top: copy an <h2> and its list. -->
 
+    <h2 id="2026-11-30-group-watch">30 November 2026: watch pages for a whole group, and move pages</h2>
+    <ul>
+      <li><b>Move pages under another page.</b> A new bulk action puts the ticked pages under a page you choose, in any space, with their own child pages, one at a time in the order you ticked them. The preview leaves out what can't or needn't move, so a whole branch keeps its shape, and <b>Undo</b> puts the pages back under their old parent pages. See <a href="../#move">how it works</a>.</li>
+      <li><b>For: A group…</b> Watch and Stop watching can now add or remove everyone in a Confluence group on the pages you tick, up to 2,500 watch changes a run. App accounts and accounts that aren't active are left out, and people who join the group later aren't added. Like watching for someone else, it's for Confluence admins and space admins. See <a href="../#group-watch">how it works</a>.</li>
+      <li><b>One page at a time when someone can't see it.</b> When you watch pages for someone else (one person or a group) and they can't view one of the pages, that page is refused for them and the run carries on.</li>
+      <li><b>A new permission: read groups.</b> The app needs to read your site's groups and their members for this, so a Confluence admin approves the update before it reaches your site. Until then the app works as before. The groups and members are read in the browser and never stored (see <a href="../../privacy/#query-bulk">privacy</a>).</li>
+    </ul>
+
     <h2 id="2026-11-30-no-labels">30 November 2026: find pages with no labels</h2>
     <ul>
       <li><b>Has no labels.</b> A new label rule in the builder, <b>Has no labels at all (checked by the app)</b>, finds the pages, blog posts and files without labels, something Confluence's own search can't do. In the CQL box it's written <code>label is EMPTY</code>. The app checks up to 2,000 results a search and says how many it checked. See <a href="../#no-labels">how it works</a>.</li>

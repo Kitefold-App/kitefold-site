@@ -29,7 +29,7 @@
     <div>
       <span class="pill">Now on the Atlassian Marketplace</span>
       <h1 style="margin-top:16px">Query &amp; Bulk Actions for Confluence</h1>
-      <p class="lead">Write a Confluence search in plain English, with a builder or in CQL, and check it before it runs. Save it and share it with your team, show its live results on any page, and change the results in bulk: add, remove, rename or merge labels, watch pages, or archive them, always with a preview first. Or export the pages it finds to Markdown, with their images.</p>
+      <p class="lead">Write a Confluence search in plain English, with a builder or in CQL, and check it before it runs. Save it and share it with your team, show its live results on any page, and change the results in bulk: add, remove, rename or merge labels, watch pages, move them under another page, or archive them, always with a preview first. Or export the pages it finds to Markdown, with their images.</p>
       <div class="btns">
         <a class="btn btn-primary" href="https://marketplace.atlassian.com/apps/3669018913?hosting=cloud&amp;utm_source=kitefold.app&amp;utm_medium=referral&amp;utm_campaign=query-bulk&amp;utm_content=top">Get it on the Marketplace</a>
         <a class="btn btn-ghost" href="#getting-started">How to set it up</a>
@@ -74,8 +74,8 @@
         <p class="muted">Add or remove labels on up to 500 pages, blog posts and files at a time, or rename or merge a label across the whole site.</p>
       </div>
       <div class="card">
-        <h3>Watchers and archive</h3>
-        <p class="muted">Watch or stop watching many pages at once, for yourself or (as an admin) for someone else. Archive up to 300 pages in one run.</p>
+        <h3>Watchers, moving and archive</h3>
+        <p class="muted">Watch or stop watching many pages at once, for yourself or (as an admin) for someone else or a whole group. Move pages under another page, with their child pages. Archive up to 300 pages in one run.</p>
       </div>
       <div class="card">
         <h3>Preview, results and undo</h3>
@@ -99,7 +99,7 @@
       <ul class="ticks">
         <li><b>Runs as you.</b> Searches and changes run in your browser as you, so you see only what you can open and change only what Confluence lets you change. Pages you can't edit are refused, never changed.</li>
         <li><b>A preview before every change.</b> Nothing changes until you've seen what will happen and confirmed it. Archiving needs a second tick.</li>
-        <li><b>Nothing is ever deleted.</b> The app adds and removes labels and watchers and archives pages. Archived pages can be restored in Confluence.</li>
+        <li><b>Nothing is ever deleted.</b> The app adds and removes labels and watchers, moves pages and archives pages. Archived pages can be restored in Confluence.</li>
         <li><b>Exports stay with you.</b> Export to Markdown reads the pages in your browser, as you, and saves the zip straight to your computer. The app keeps no copy.</li>
         <li><b>Nothing leaves Atlassian.</b> The app runs on Atlassian Forge and makes no calls to outside services. “Ask in plain English” uses an AI model hosted by Atlassian and never sees page content. No analytics or tracking.</li>
       </ul>
@@ -219,14 +219,17 @@
         <tbody>
           <tr><td>Add labels / Remove labels</td><td>On the ticked pages, blog posts and files. Only labels the item needs to gain or lose are changed.</td></tr>
           <tr><td>Rename or merge a label (whole site)</td><td>Finds everything with the old label (or several, to merge them) that you can see, in every space, up to 500 at a time. Each item gets the new label first, then loses the old one. The preview names the spaces it will change. <b>Find the next ones</b> carries on with the rest.</td></tr>
-          <tr><td>Watch / Stop watching</td><td>For you, or for someone else. Confluence only lets Confluence admins and space admins change someone else's watching; for anyone else the run stops at the first refusal. Someone added as a watcher isn't notified that you did it.</td></tr>
+          <tr><td>Watch / Stop watching</td><td>For you, for someone else, or for <a href="#group-watch">everyone in a group</a>. Confluence only lets Confluence admins and space admins change someone else's watching; for anyone else the run stops at Confluence's refusal (your own watching still changes). Someone who can't view a page is refused for that page only. Someone added as a watcher isn't notified that you did it.</td></tr>
+          <tr><td>Move pages under another page</td><td>Puts the ticked pages under the page you choose, in any space, with their own child pages. Undo puts them back. See <a href="#move">Moving pages</a>.</td></tr>
           <tr><td>Archive pages</td><td>Moves the ticked pages to their space's archive. See <a href="#archive">Archiving pages</a>.</td></tr>
           <tr><td>Export to Markdown (download a zip)</td><td>Saves the ticked pages and blog posts as Markdown files, with their images, in a zip on your computer. Nothing in Confluence changes. See <a href="#markdown">Exporting to Markdown</a>.</td></tr>
         </tbody>
       </table>
     </div>
     <ul>
-      <li><b>Undo:</b> after a label or watcher run, <b>Undo these changes</b> reverses exactly what that run changed, whatever search is on screen. It's kept in the open tab only, so it's gone after a reload.</li>
+      <li id="move"><b>Moving pages:</b> tick the pages, choose <b>Move pages under another page</b> and paste the address of the page they should go under (its address from the browser, its <b>Copy link</b>, or its id). The preview reads where each page is now and leaves out what can't or needn't move: blog posts and files, the space's home page, pages at the top of a space or in a folder (move those by hand), the chosen page itself, pages that contain it, and pages already under it. A ticked page's ticked child pages go along with it, so <b>Select all</b> over a branch keeps its shape. The pages go in one at a time, in the order you ticked them, as the chosen page's last child pages, taking their own child pages, labels, watchers and history with them; they can move into another space, where a page with the same title is refused. You need to be able to edit each page and add pages where it's going; a page under a restricted page can only be seen by the people that page allows. Up to 500 pages a run. <b>Undo</b> puts each page back under its old parent page, at the end of its child pages. The results (and their CSV) say where each page came from and went, with the pages' ids. Confluence's search can list a moved page in its old place for a short while.</li>
+      <li id="group-watch"><b>Watching for a group:</b> choose <b>Watch</b> or <b>Stop watching</b>, then For <b>A group…</b> and pick the group. The app reads who is in it now (people who join later aren't added) and leaves out app accounts and accounts that aren't active; the line under the picker says how many people that is. Each person is checked page by page, so people already watching are left as they are, and the results list every page and person. One run makes up to 2,500 watch changes (people × pages) and takes up to 500 people from a group. As for one person, only Confluence admins and space admins can do it. Undo works as for any watcher run.</li>
+      <li><b>Undo:</b> after a label, watcher or move run, <b>Undo these changes</b> reverses exactly what that run changed, whatever search is on screen. It's kept in the open tab only, so it's gone after a reload.</li>
       <li><b>If Confluence is busy</b>, the run slows to one item at a time and may pause. <b>Run the rest</b> carries on with the items not started.</li>
       <li><b>If you leave the page during a run</b>, it stops. The next time you open the app it says how far it got; run the same change again to finish (items already changed are skipped).</li>
     </ul>
@@ -315,7 +318,7 @@
 
     <details>
       <summary>Can it delete pages or labels for good?</summary>
-      <p>No. It adds and removes labels on items, changes watching and archives pages. It never deletes pages, files or anything else, and archived pages can be restored.</p>
+      <p>No. It adds and removes labels on items, changes watching, moves pages and archives pages. It never deletes pages, files or anything else, and archived pages can be restored.</p>
     </details>
 
     <details>
