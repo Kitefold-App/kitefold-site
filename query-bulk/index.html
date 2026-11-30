@@ -168,8 +168,8 @@
 
     <p id="no-labels"><b>Pages with no labels.</b> Confluence's search can't find content without labels, so the app checks for you. In the builder, choose the label rule <b>Has no labels at all (checked by the app)</b>; in the CQL box, write <code>label is EMPTY</code> as a condition of its own, for example <code>space = "DOCS" AND type = page AND label is EMPTY</code>.</p>
     <ul>
-      <li>The app reads the search's results with their labels and keeps the ones with none, checking <b>up to 2,000 results</b>. The count line says how many it checked; for a bigger search, narrow it (by space or date, say) and run each part. <b>Stop</b> keeps what was checked so far.</li>
-      <li>Only shared labels count: a personal <code>my:</code> label, which only its owner can see, doesn't.</li>
+      <li>The app reads the search's results with their labels and keeps the ones with none, checking <b>up to 2,000 results</b>. The count line says how many it checked; for a bigger search, narrow it (by space or date, say) and run each part. <b>Stop</b> keeps what was checked so far. It can take a few seconds to register, so the count line may show more checked than the progress did when you pressed it.</li>
+      <li>Only shared labels count: a personal <code>my:</code> label, which only its owner can see, doesn't. A space's home page is a page too, so it's listed when it has no labels.</li>
       <li>Paging, <b>Select all</b>, <b>Export CSV</b> and <b>Export to Markdown</b> use the list it found. After a bulk change it checks again, so pages you've just labelled drop out.</li>
       <li>Join it to the rest with AND, put any OR inside brackets, and leave out <code>label =</code> and <code>label in</code>. It works on this page only, not in the <b>Query results</b> macro.</li>
     </ul>
