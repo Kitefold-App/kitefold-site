@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to export Confluence pages to Markdown (with images) | Kitefold</title>
-<meta name="description" content="Confluence Cloud has no Markdown export. Here&#x27;s what its own exports give you, how to turn an HTML space export into Markdown, and how to export the pages a search finds as Markdown files with their images.">
+<meta name="description" content="Confluence Cloud&#x27;s new Export to Markdown does one page at a time, without its images. Here&#x27;s what it keeps and drops, how to convert a whole space with pandoc, and how to export the pages a search finds as Markdown files with their images.">
 <link rel="canonical" href="https://kitefold.app/guides/confluence-to-markdown/">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../styles.css">
 <script src="../../menu.js"></script>
 <meta property="og:title" content="How to export Confluence pages to Markdown (with images) | Kitefold">
-<meta property="og:description" content="Confluence Cloud has no Markdown export. Here&#x27;s what its own exports give you, how to turn an HTML space export into Markdown, and how to export the pages a search finds as Markdown files with their images.">
+<meta property="og:description" content="Confluence Cloud&#x27;s new Export to Markdown does one page at a time, without its images. Here&#x27;s what it keeps and drops, how to convert a whole space with pandoc, and how to export the pages a search finds as Markdown files with their images.">
 <meta property="og:url" content="https://kitefold.app/guides/confluence-to-markdown/">
 <meta property="og:type" content="article">
 </head>
@@ -28,19 +28,37 @@
   <div class="wrap">
     <span class="eyebrow"><a href="../">Guides</a></span>
     <h1>How to export Confluence pages to Markdown (with images)</h1>
-    <p class="lead">Confluence Cloud can't export to Markdown. A single page exports to Word or PDF, and a whole space to PDF, CSV, HTML or XML. The closest route without an app is a space's HTML export run through a converter such as pandoc, which leaves clean-up to do. To export just the pages you need, by label, space or any search, as Markdown files with their images, use an app.</p>
+    <p class="lead">For one page, Confluence Cloud now has its own export: <b>•••</b> → <b>Export</b> → <b>Export to Markdown</b>. It does one page at a time and leaves out images. There's no Markdown option for a whole space; without an app, the closest route is the space's HTML export run through a converter such as pandoc, which leaves clean-up to do. To export many pages at once, by label, space or any search, with their images, use an app.</p>
 
     <h2 id="built-in">What Confluence exports on its own</h2>
     <div class="table-scroll">
       <table>
         <thead><tr><th>What</th><th>Formats</th><th>Who can do it</th></tr></thead>
         <tbody>
-          <tr><td>One page or blog post (<b>•••</b> → <b>Export</b>)</td><td>Word, PDF</td><td>Anyone who can view it</td></tr>
-          <tr><td>A space, or pages picked from it (<b>Space settings</b> → <b>General</b> → <b>Export space</b>)</td><td>PDF, CSV; HTML and XML under <b>Advanced options</b> (Atlassian is ending XML on 1 December 2026)</td><td>Space admins</td></tr>
+          <tr><td>One page (<b>•••</b> → <b>Export</b>)</td><td>Word, PDF, Markdown (new)</td><td>Anyone who can view it</td></tr>
+          <tr><td>One blog post (<b>•••</b> → <b>Export</b>)</td><td>PDF, Markdown (new)</td><td>Anyone who can view it</td></tr>
+          <tr><td>A space, or pages picked from it</td><td>PDF, CSV, HTML, XML</td><td>Space admins</td></tr>
         </tbody>
       </table>
     </div>
-    <p>None of these is Markdown. For Markdown, the HTML space export is the usual starting point, because HTML converts to Markdown reasonably well.</p>
+    <p>Space exports are under <b>Space settings</b> → <b>General</b> → <b>Export space</b>, with HTML and XML in <b>Advanced options</b>. XML still works, but Atlassian stopped supporting it on 1 December 2026.</p>
+    <p>Only the single-page export gives you Markdown. For a whole space, the HTML export is the usual starting point, because HTML converts to Markdown reasonably well.</p>
+
+    <h2 id="one-page">One page, with Confluence's own Export to Markdown</h2>
+    <ol>
+      <li>Open the page or blog post and choose <b>•••</b> at the top right, then <b>Export</b>.</li>
+      <li>Choose <b>Export to Markdown</b>. One <code>.md</code> file is saved to your computer.</li>
+    </ol>
+    <p>Atlassian started rolling this out in late 2026, so if you don't see it, your site may not have it yet. Headings, lists, simple tables and code blocks (with their language) come through well. For a page that's mostly text, it may be all you need.</p>
+    <h3>What it leaves out</h3>
+    <ul>
+      <li><b>Images.</b> They're dropped, with nothing in the file to show where they were.</li>
+      <li><b>The page's title and details.</b> The file starts at the first line of the page, with no title, labels, address or date inside it.</li>
+      <li><b>Panel types.</b> Info, tip, note and warning panels all become plain paragraphs.</li>
+      <li><b>Macros it can't convert,</b> such as a table of contents, an included page or another app's macro. They disappear without a note.</li>
+      <li><b>Links that work elsewhere.</b> Links to other pages still go to Confluence.</li>
+      <li><b>More than one page.</b> There's no way to pick several pages, child pages or a space.</li>
+    </ul>
 
     <h2 id="html-export">From an HTML space export, with pandoc</h2>
     <ol>
@@ -62,7 +80,6 @@
       <li><b>Links to other pages go back to Confluence,</b> so the files still depend on it.</li>
       <li><b>Images are named by attachment id,</b> such as <code>attachments/20316225/20283415.png</code>, not by their file names, so they need renaming if the Markdown goes anywhere else.</li>
     </ul>
-    <p>For one or two short pages, copying the page and pasting it into a Markdown editor keeps headings, bold, italic, lists and links, but drops images, panels and most tables.</p>
 
     <h2 id="with-the-app">By search, label or space with Query &amp; Bulk Actions</h2>
     <ol>
@@ -83,7 +100,7 @@
       <li><b>It runs in your browser, as you.</b> You only export pages you can open, and the pages go straight from Confluence to your computer. The app keeps no copy.</li>
     </ul>
     <div class="note">
-      <p><b>Disclosure:</b> Kitefold makes Query &amp; Bulk Actions, so we're not neutral. Confluence's HTML export and pandoc are free, and may be all you need for a one-off export of a whole space.</p>
+      <p><b>Disclosure:</b> Kitefold makes Query &amp; Bulk Actions, so we're not neutral. Confluence's own Export to Markdown may be all you need for a page or two, and its HTML export with pandoc (both free) for a one-off export of a whole space.</p>
     </div>
     <div class="btns">
       <a class="btn btn-primary" href="https://marketplace.atlassian.com/apps/3669018913?hosting=cloud&amp;utm_source=kitefold.app&amp;utm_medium=referral&amp;utm_campaign=guide-markdown">Get it on the Marketplace</a>
@@ -97,7 +114,7 @@
       <li><a href="../orphan-pages-in-confluence/">How to find orphan pages in Confluence</a></li>
       <li><a href="../unused-attachments-in-confluence/">How to find unused attachments in Confluence (and free up storage)</a></li>
     </ul>
-    <p class="faint">Checked against Confluence Cloud in November 2026, with a real HTML export converted by pandoc 3. Sources: Atlassian's <a href="https://support.atlassian.com/confluence-cloud/docs/export-content-to-word-pdf-html-and-xml/" rel="noopener">Export a space's content as Word, PDF, or data files</a>. Confluence changes often; if something here no longer matches what you see, email <a href="mailto:support@kitefold.app">support@kitefold.app</a> and we'll update it.</p>
+    <p class="faint">Export to Markdown checked on Confluence Cloud on 16 December 2026, with the Markdown for our test pages read through Confluence's API; the HTML route checked in November 2026 with a real export converted by pandoc 3. Sources: Atlassian's <a href="https://support.atlassian.com/confluence-cloud/docs/export-content-to-word-pdf-html-and-xml/" rel="noopener">Export a space's content as Word, PDF, or data files</a> and <a href="https://support.atlassian.com/confluence/kb/xml-export-end-of-life-confluence-cloud/" rel="noopener">XML export end of life</a>. Confluence changes often; if something here no longer matches what you see, email <a href="mailto:support@kitefold.app">support@kitefold.app</a> and we'll update it.</p>
   </div>
 </div>
 </main>
