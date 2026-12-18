@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mermaid cheat sheet: flowcharts, sequence and ER diagrams, and Gantt charts | Kitefold</title>
+<meta name="description" content="Mermaid syntax you will use most, with copy-paste examples drawn in Mermaid 12.3 and 13.0: flowchart shapes and arrows, sequence diagram arrows and blocks, ER cardinality, and Gantt tasks.">
+<link rel="canonical" href="https://kitefold.app/guides/mermaid-cheat-sheet/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../menu.js"></script>
+<meta property="og:title" content="Mermaid cheat sheet: flowcharts, sequence and ER diagrams, and Gantt charts | Kitefold">
+<meta property="og:description" content="Mermaid syntax you will use most, with copy-paste examples drawn in Mermaid 12.3 and 13.0: flowchart shapes and arrows, sequence diagram arrows and blocks, ER cardinality, and Gantt tasks.">
+<meta property="og:url" content="https://kitefold.app/guides/mermaid-cheat-sheet/">
+<meta property="og:type" content="article">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="../../">Home</a><a href="../../task-report/">Task Report</a><a href="../../link-health/">Link Health</a><a href="../../query-bulk/">Query &amp; Bulk</a><a href="../../mermaid/">Mermaid</a><a href="../../guides/" aria-current="page">Guides</a><a href="../../help/">Help</a><a href="../../privacy/">Privacy</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="doc">
+  <div class="wrap">
+    <span class="eyebrow"><a href="../">Guides</a></span>
+    <h1>Mermaid cheat sheet: flowcharts, sequence and ER diagrams, and Gantt charts</h1>
+    <p class="lead">The Mermaid syntax you'll use most, with copy-paste examples. Every example here was drawn with Mermaid 12.3 and 13.0. In Confluence Cloud, Mermaid needs an app to draw it: see <a href="../mermaid-diagrams-in-confluence/">how to add Mermaid diagrams to Confluence</a>.</p>
+    <p>Jump to: <a href="#flowchart">Flowcharts</a> · <a href="#sequence">Sequence diagrams</a> · <a href="#er">ER diagrams</a> · <a href="#gantt">Gantt charts</a> · <a href="#more">More types</a></p>
+
+    <h2 id="flowchart">Flowcharts</h2>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">flowchart LR
+  A[Request] --&gt; B{Approved?}
+  B -- Yes --&gt; C([Done])
+  B -- No --&gt; D[Ask for changes]
+  D --&gt; A</code></pre>
+    <figure style="margin:1.2em 0 1.6em">
+      <img src="../img/mermaid-flow-basic.svg" width="654" height="211" loading="lazy" alt="The flowchart drawn: Request, an Approved? decision, Done, and Ask for changes looping back to Request" style="display:block;max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff;padding:8px">
+      <figcaption class="caption">The example above, drawn by Mermaid by Kitefold.</figcaption>
+    </figure>
+    <p>The first line names the type and direction. Each line after it joins steps; a step is an id, optionally followed by its label in a shape.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Direction</th><th>Means</th></tr></thead>
+        <tbody>
+          <tr><td><code>TD or TB</code></td><td>Top to bottom</td></tr>
+          <tr><td><code>BT</code></td><td>Bottom to top</td></tr>
+          <tr><td><code>LR</code></td><td>Left to right</td></tr>
+          <tr><td><code>RL</code></td><td>Right to left</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 id="shapes">Shapes</h3>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Write</th><th>Shape</th></tr></thead>
+        <tbody>
+          <tr><td><code>A[Box]</code></td><td>Rectangle</td></tr>
+          <tr><td><code>A(Rounded)</code></td><td>Rounded rectangle</td></tr>
+          <tr><td><code>A([Pill])</code></td><td>Pill (start or end)</td></tr>
+          <tr><td><code>A{Decision}</code></td><td>Diamond</td></tr>
+          <tr><td><code>A[(Database)]</code></td><td>Cylinder</td></tr>
+          <tr><td><code>A((Circle))</code></td><td>Circle</td></tr>
+          <tr><td><code>A[[Subroutine]]</code></td><td>Box with double sides</td></tr>
+          <tr><td><code>A{{Hexagon}}</code></td><td>Hexagon</td></tr>
+          <tr><td><code>A[/Input or output/]</code></td><td>Parallelogram</td></tr>
+          <tr><td><code>A&gt;Flag]</code></td><td>Flag</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 id="links">Arrows and lines</h3>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Write</th><th>Draws</th></tr></thead>
+        <tbody>
+          <tr><td><code>A --&gt; B</code></td><td>Arrow</td></tr>
+          <tr><td><code>A --- B</code></td><td>Line, no arrowhead</td></tr>
+          <tr><td><code>A -.-&gt; B</code></td><td>Dotted arrow</td></tr>
+          <tr><td><code>A ==&gt; B</code></td><td>Thick arrow</td></tr>
+          <tr><td><code>A -- Yes --&gt; B</code></td><td>Arrow with a label</td></tr>
+          <tr><td><code>A --&gt;|Yes| B</code></td><td>The same, other way to write it</td></tr>
+          <tr><td><code>A &lt;--&gt; B</code></td><td>Arrowheads at both ends</td></tr>
+          <tr><td><code>A --o B</code></td><td>Circle end</td></tr>
+          <tr><td><code>A --x B</code></td><td>Cross end</td></tr>
+          <tr><td><code>A --&gt; B &amp; C</code></td><td>One step to two</td></tr>
+          <tr><td><code>A --&gt; B --&gt; C</code></td><td>A chain on one line</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 id="subgraphs">Groups, quotes and comments</h3>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">flowchart TB
+  subgraph Web
+    UI[Browser] --&gt; API
+  end
+  subgraph Data
+    DB[(Database)]
+  end
+  API --&gt; DB</code></pre>
+    <ul>
+      <li><b>Groups:</b> <code>subgraph Name</code> … <code>end</code> draws a box round the steps inside.</li>
+      <li><b>Punctuation in a label:</b> quote it, as in <code>A["Price (GBP)"]</code>. Brackets, colons and quotes break an unquoted label.</li>
+      <li><b>Ids:</b> one word, and never <code>end</code>. Reuse the id to point at the same step again.</li>
+      <li><b>Comments:</b> a line starting <code>%%</code> is ignored.</li>
+    </ul>
+
+    <h2 id="sequence">Sequence diagrams</h2>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">sequenceDiagram
+  autonumber
+  actor U as User
+  participant W as Web app
+  participant A as API
+  U-&gt;&gt;W: Sign in
+  W-&gt;&gt;+A: POST /login
+  A--&gt;&gt;-W: 200 OK and a token
+  alt Token is valid
+    W--&gt;&gt;U: Show the dashboard
+  else Token has expired
+    W--&gt;&gt;U: Ask to sign in again
+  end
+  Note over W,A: Every call uses HTTPS</code></pre>
+    <figure style="margin:1.2em 0 1.6em">
+      <img src="../img/mermaid-seq-basic.svg" width="696" height="623" loading="lazy" alt="The sequence diagram drawn: User, Web app and API, numbered messages, an alt block for a valid or expired token, and a note over Web app and API" style="display:block;max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff;padding:8px">
+      <figcaption class="caption">The example above, drawn by Mermaid by Kitefold.</figcaption>
+    </figure>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Write</th><th>Draws</th></tr></thead>
+        <tbody>
+          <tr><td><code>A-&gt;&gt;B: text</code></td><td>Solid line, arrowhead (a call)</td></tr>
+          <tr><td><code>B--&gt;&gt;A: text</code></td><td>Dashed line, arrowhead (a reply)</td></tr>
+          <tr><td><code>A-&gt;B: text</code></td><td>Solid line, no arrowhead</td></tr>
+          <tr><td><code>B--&gt;A: text</code></td><td>Dashed line, no arrowhead</td></tr>
+          <tr><td><code>A-xB: text</code></td><td>Solid line ending in a cross</td></tr>
+          <tr><td><code>A-)B: text</code></td><td>Open arrowhead (async)</td></tr>
+          <tr><td><code>A-&gt;&gt;+B: text</code></td><td>Call that starts B's activation bar</td></tr>
+          <tr><td><code>B--&gt;&gt;-A: text</code></td><td>Reply that ends it</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><b>Who's in it:</b> <code>participant W as Web app</code> draws a box; <code>actor U as User</code> draws a person. Without these, names appear in the order they're first used.</li>
+      <li><b>Blocks:</b> <code>loop</code>, <code>opt</code>, <code>alt</code> … <code>else</code>, <code>par</code> … <code>and</code>, <code>critical</code> and <code>break</code>, each closed with <code>end</code>.</li>
+      <li><b>Notes:</b> <code>Note over A,B: text</code>, or <code>Note right of A: text</code>.</li>
+      <li><b>Numbering:</b> <code>autonumber</code> on its own line numbers every message.</li>
+    </ul>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">sequenceDiagram
+  participant C as Client
+  participant S as Server
+  loop Every 30 seconds
+    C-&gt;&gt;S: Poll for news
+  end
+  opt There is news
+    S--&gt;&gt;C: New items
+  end
+  par Save
+    S-&gt;&gt;S: Write to the log
+  and Notify
+    S--&gt;&gt;C: Push a message
+  end</code></pre>
+
+    <h2 id="er">ER diagrams</h2>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">erDiagram
+  CUSTOMER ||--o{ ORDER : places
+  ORDER ||--|{ ORDER_LINE : contains
+  PRODUCT ||--o{ ORDER_LINE : "appears in"
+  CUSTOMER {
+    int id PK
+    string name
+    string email UK
+  }
+  ORDER {
+    int id PK
+    int customer_id FK
+    date placed_on
+  }</code></pre>
+    <figure style="margin:1.2em 0 1.6em">
+      <img src="../img/mermaid-er-basic.svg" width="402" height="614" loading="lazy" alt="The ER diagram drawn: CUSTOMER places ORDER, ORDER contains ORDER_LINE, PRODUCT appears in ORDER_LINE, with columns and keys listed in CUSTOMER and ORDER" style="display:block;max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff;padding:8px">
+      <figcaption class="caption">The example above, drawn by Mermaid by Kitefold.</figcaption>
+    </figure>
+    <p>A relationship is <code>LEFT cardinality--cardinality RIGHT : label</code>. Each end has two marks: the outer one is the most, the inner one the least.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Left end</th><th>Right end</th><th>Means</th></tr></thead>
+        <tbody>
+          <tr><td><code>|o</code></td><td><code>o|</code></td><td>Zero or one</td></tr>
+          <tr><td><code>||</code></td><td><code>||</code></td><td>Exactly one</td></tr>
+          <tr><td><code>}o</code></td><td><code>o{</code></td><td>Zero or more</td></tr>
+          <tr><td><code>}|</code></td><td><code>|{</code></td><td>One or more</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><b>Line style:</b> <code>--</code> is a solid line (identifying: the child can't exist without the parent); <code>..</code> is dashed (non-identifying).</li>
+      <li><b>Columns:</b> <code>type name</code> inside <code>ENTITY { … }</code>, with <code>PK</code>, <code>FK</code> or <code>UK</code> after the name for keys.</li>
+      <li><b>Labels with spaces:</b> quote them, as in <code>: "appears in"</code>.</li>
+    </ul>
+
+    <h2 id="gantt">Gantt charts</h2>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">gantt
+  title Website relaunch
+  dateFormat YYYY-MM-DD
+  excludes weekends
+  section Design
+    Wireframes    :done, w1, 2027-01-04, 5d
+    Visual design :active, v1, after w1, 7d
+  section Build
+    Front end     :b1, after v1, 10d
+    Content       :b2, after v1, 8d
+  section Launch
+    Go live       :milestone, m1, after b1, 0d</code></pre>
+    <figure style="margin:1.2em 0 1.6em">
+      <img src="../img/mermaid-gantt.svg" width="760" height="220" loading="lazy" alt="The Gantt chart drawn: Website relaunch, with Wireframes done, Visual design active, Front end and Content after it, and a Go live milestone" style="display:block;max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff;padding:8px">
+      <figcaption class="caption">The example above, drawn by Mermaid by Kitefold.</figcaption>
+    </figure>
+    <ul>
+      <li><b>A task:</b> <code>Name :tags, id, start, length</code>. Tags and id are optional; start is a date in the <code>dateFormat</code> or <code>after id</code>; length is days (<code>5d</code>), weeks (<code>2w</code>) or an end date.</li>
+      <li><b>Tags:</b> <code>done</code>, <code>active</code>, <code>crit</code> (critical) and <code>milestone</code> (a diamond; give it <code>0d</code>).</li>
+      <li><b>Working days:</b> <code>excludes weekends</code> skips Saturdays and Sundays when counting lengths.</li>
+      <li><b>Sections:</b> <code>section Name</code> starts a new row group.</li>
+      <li><b>Keep task names short:</b> the name is drawn inside the bar, and long names on short bars get cramped.</li>
+    </ul>
+
+    <h2 id="more">More types: starters</h2>
+    <p>State diagram:</p>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">stateDiagram-v2
+  [*] --&gt; Draft
+  Draft --&gt; InReview : Submit
+  InReview --&gt; Draft : Changes asked
+  InReview --&gt; Published : Approve
+  Published --&gt; [*]</code></pre>
+    <p>Class diagram:</p>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">classDiagram
+  class Order {
+    +int id
+    +Date placedOn
+    +total() Money
+  }
+  class Customer {
+    +String name
+  }
+  Customer "1" --&gt; "*" Order : places</code></pre>
+    <p>Pie chart:</p>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">pie title Where support time goes
+  "Questions" : 45
+  "Bugs" : 30
+  "Set-up" : 25</code></pre>
+    <p>Mindmap (indentation sets the levels):</p>
+    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">mindmap
+  root((Launch))
+    Website
+      Pricing page
+      Help pages
+    Marketplace
+      Listing
+      Video</code></pre>
+    <p>In Confluence, Mermaid by Kitefold draws all of these and more, with ten templates to start from. Have an AI tool write the first draft? See <a href="../paste-ai-mermaid-into-confluence/">pasting Mermaid from ChatGPT, Claude or Copilot</a>.</p>
+    <div class="note">
+      <p><b>Disclosure:</b> Kitefold makes Mermaid by Kitefold, a free Mermaid macro for Confluence Cloud. The syntax on this page works in any Mermaid tool.</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://marketplace.atlassian.com/apps/3769781285?hosting=cloud&amp;utm_source=kitefold.app&amp;utm_medium=referral&amp;utm_campaign=guide-mermaid-cheat&amp;utm_content=bottom">Get it on the Marketplace</a>
+      <a class="btn btn-ghost" href="../../mermaid/#help">Read the Mermaid by Kitefold help</a>
+      <span class="faint">Free, no account</span>
+    </div>
+
+    <h2 id="related">Related guides</h2>
+    <ul>
+      <li><a href="../mermaid-diagrams-in-confluence/">How to add Mermaid diagrams to Confluence Cloud</a></li>
+      <li><a href="../paste-ai-mermaid-into-confluence/">How to paste a Mermaid diagram from ChatGPT, Claude or Copilot into Confluence</a></li>
+    </ul>
+    <p class="faint">Checked on Confluence Cloud in December 2026; examples drawn with Mermaid 12.3 and 13.0 on 18 December 2026. Every example was drawn with Mermaid 12.3.0 and 13.0.0; the pictures are Mermaid by Kitefold's light theme. The full syntax is in the <a href="https://mermaid.js.org/intro/" rel="noopener">Mermaid documentation</a>. Confluence changes often; if something here no longer matches what you see, email <a href="mailto:support@kitefold.app">support@kitefold.app</a> and we'll update it.</p>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+      <p style="margin-top:10px">Small, careful apps for Confluence Cloud.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <p><a href="../../task-report/">All-Spaces Task Report</a></p>
+      <p><a href="../../link-health/">Link Health &amp; Cleanup</a></p>
+      <p><a href="../../query-bulk/">Query &amp; Bulk Actions</a></p>
+      <p><a href="../../mermaid/">Mermaid by Kitefold</a></p>
+      <p><a href="../../guides/">Confluence guides</a></p>
+      <p><a href="../../guides/confluence-link-checker/">Free link checker</a></p>
+      <p><a href="../../help/">Help and FAQ</a></p>
+      <p><a href="../../support/">Support and service levels</a></p>
+      <p><a href="../../privacy/">Privacy policy</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Support: <a href="mailto:support@kitefold.app">support@kitefold.app</a></p>
+      <p>General: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a></p>
+      
+    </div>
+    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Kitefold is not affiliated with or endorsed by Atlassian.</p>
+  </div>
+</footer>
+</body>
+</html>
