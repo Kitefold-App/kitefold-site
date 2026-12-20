@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shared Calendar for Confluence: help | Kitefold</title>
+<meta name="description" content="Help for Shared Calendar, the team calendar for Confluence Cloud: calendars, events, repeats and rotas, Who&#x27;s out, time zones, the macro, importing, Add from text, Rovo, limits and your data.">
+<link rel="canonical" href="https://kitefold.app/shared-calendar/help/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../menu.js"></script>
+<meta property="og:title" content="Shared Calendar for Confluence: help | Kitefold">
+<meta property="og:description" content="Help for Shared Calendar, the team calendar for Confluence Cloud: calendars, events, repeats and rotas, Who&#x27;s out, time zones, the macro, importing, Add from text, Rovo, limits and your data.">
+<meta property="og:url" content="https://kitefold.app/shared-calendar/help/">
+<meta property="og:type" content="website">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="../../">Home</a><a href="../../task-report/">Task Report</a><a href="../../link-health/">Link Health</a><a href="../../query-bulk/">Query &amp; Bulk</a><a href="../../mermaid/">Mermaid</a><a href="../../guides/">Guides</a><a href="../../help/">Help</a><a href="../../privacy/">Privacy</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="doc">
+  <div class="wrap">
+    <span class="eyebrow">Shared Calendar · Help</span>
+    <h1>Shared Calendar for Confluence: help</h1>
+    <p class="lead">Shared Calendar puts your team's events, leave and on-call rotas in Confluence Cloud: one calendar across the whole site, one in each space, and a macro for any page, with every time shown in each reader's own time zone. It's coming to the Atlassian Marketplace in early 2027.</p>
+
+    <nav class="toc" aria-label="Help on this page">
+      <ol>
+        <li><a href="#start">Where to find it</a></li>
+        <li><a href="#calendars">Calendars</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#repeats">Repeating events and rotas</a></li>
+        <li><a href="#views">Views, search and filters</a></li>
+        <li><a href="#time-zones">Time zones</a></li>
+        <li><a href="#macro">The Calendar macro</a></li>
+        <li><a href="#import">Importing a calendar file</a></li>
+        <li><a href="#from-text">Add from text</a></li>
+        <li><a href="#rovo">The Calendar assistant in Rovo</a></li>
+        <li><a href="#settings">Settings for Confluence admins</a></li>
+        <li><a href="#keys">Keyboard shortcuts</a></li>
+        <li><a href="#phones">Phones</a></li>
+        <li><a href="#limits">Limits</a></li>
+        <li><a href="#data">Your data, and uninstalling</a></li>
+        <li><a href="#faq">Common questions</a></li>
+        <li><a href="#support">Contact support</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="start">1. Where to find it</h2>
+    <ul>
+      <li><b>Team calendar:</b> in Confluence's <b>Apps</b> menu. It shows every calendar you can see, from every space, grouped by space.</li>
+      <li><b>A space's calendars:</b> <b>Shared calendars</b> in the space's sidebar. It shows that space's calendars, with the same tools.</li>
+      <li><b>On a page:</b> type <code>/calendar</code> in the editor to add the Calendar macro (see <a href="#macro">the macro</a>).</li>
+    </ul>
+    <p>The first time a site has no calendars, the Team calendar offers three starters: <b>Team leave</b>, <b>On-call rota</b> and <b>Team events</b>. Pick one and a space, press <b>Create</b>, and you're straight into adding the first entry.</p>
+
+    <h2 id="calendars">2. Calendars</h2>
+    <p>A calendar belongs to a space, and a space can have several (for example Team events, Team leave and On call). Use <b>Create</b> → <b>Calendar</b> on a space's Shared calendars page to make one, with a name, a colour and a default type.</p>
+    <ul>
+      <li><b>Who can see and change it</b> follows the space: anyone who can view the space can see its calendars, and anyone who can add content can add events. In a calendar's <b>Settings</b> you can narrow that: everyone sees it but only some people change it, or only some people see it at all. These are Confluence's own restrictions, so Confluence enforces them everywhere.</li>
+      <li><b>The calendar list</b> on the left: tick or untick a calendar to show or hide it. The <b>⋮</b> next to each one has <b>Show only this</b>, <b>Show all calendars</b>, <b>Settings</b> (or <b>Details</b> if you can't change it) and <b>Delete</b>. <b>Reorder</b> puts them in the order you want; the order is kept for you.</li>
+      <li><b>Deleting</b> a calendar deletes all its events too. Both go to the space's trash, where a space admin can restore them.</li>
+    </ul>
+
+    <h2 id="events">3. Events</h2>
+    <p>Click a day or drag across times to add an event, or use <b>Create</b> → <b>Event</b>. An event has a title, a calendar, a type (Event, Leave, On call or Travel), all day or times, and optionally people, a location, a note and a link to a Confluence page. Events can run for up to 31 days.</p>
+    <ul>
+      <li><b>Move</b> an event by dragging it, and change its length by dragging its edge. Every move can be undone.</li>
+      <li><b>Delete</b> shows <b>Undo</b> for 30 seconds.</li>
+      <li><b>Duplicate</b> copies an event into the same calendar or another one you can change.</li>
+      <li><b>Add to my calendar</b> downloads the event as a calendar file that Outlook, Google Calendar and Apple Calendar open. It's a copy, not a link: later changes in Confluence don't reach it.</li>
+    </ul>
+    <p>The messages at the bottom left of the calendar tell you what was saved, with Undo where it applies. If Confluence refuses a change, for example on a calendar you can't change, the message says so and nothing is lost.</p>
+
+    <h2 id="repeats">4. Repeating events and rotas</h2>
+    <p>In an event, <b>Repeat</b> sets every day, week, month or year, every N of them, on chosen weekdays, on a date or a weekday of the month (“the second Tuesday”, “the last Friday”), and an optional end date. The pattern is shown in words under it. Repeating events are marked ↻.</p>
+    <p>When you change or delete one date of a repeating event, you choose <b>Only this event</b>, <b>This and following events</b> or <b>All events</b>.</p>
+    <p><b>Rotas:</b> <b>Create</b> → <b>Rota</b> sets up an on-call rota: people in turn, weekly or fortnightly, the shift's start and length. It's one repeating event that hands over to the next person each time, with the next turns shown as you build it. On one date you can swap someone in for that date only, or change the order or the people from that date on. Past turns never change.</p>
+
+    <h2 id="views">5. Views, search and filters</h2>
+    <ul>
+      <li><b>Views:</b> Month, Week, Day, List (the next 30 days) and <b>Who's out</b>, from the picker at the top right. Who's out shows a row per person over two weeks or a month, with their leave, travel and on-call turns.</li>
+      <li><b>Getting around:</b> <b>Today</b>, the ‹ › arrows, or pick a day in the small month on the left.</li>
+      <li><b>Search</b> finds words in titles, locations, notes and people's names in the calendars shown. It searches the dates on screen first; press <b>Search the next 12 months</b> to look further ahead.</li>
+      <li><b>Filter</b> on the left: types, <b>Only mine</b> (events you made or are on) and a person. The heading says “Filter · on” while one is in use.</li>
+    </ul>
+    <p>Your view, hidden calendars, filters and calendar order are kept for you in your browser.</p>
+
+    <h2 id="time-zones">6. Time zones</h2>
+    <p>Everyone sees timed events in their own time zone, so a 09:00 meeting made in New York shows at 14:00 to a reader in London. All-day events, such as leave, stay on the same dates everywhere. When events on screen were made in other zones, a note under the calendar list says so, and the event itself shows its original times (“Made in New York time: 09:00 to 10:00 there”).</p>
+
+    <h2 id="macro">7. The Calendar macro</h2>
+    <ol>
+      <li>In the page editor, type <code>/calendar</code> and choose <b>Calendar</b>.</li>
+      <li>Tick up to 20 calendars, choose <b>Month</b> or <b>Upcoming list</b> (the next 30 days), and a height.</li>
+      <li>Press <b>Save</b>, then publish the page.</li>
+    </ol>
+    <p>The macro is read-only on the page: readers can move between months and open an event's details, and <b>Open in Team calendar</b> takes them to the full calendar. Each reader sees only the calendars and events they're allowed to see; the rest are left out without a gap.</p>
+
+    <h2 id="import">8. Importing a calendar file</h2>
+    <p><b>Create</b> → <b>Import a file…</b> brings an <code>.ics</code> calendar file (up to 5 MB and 2,000 events) into a calendar you can change. The file is read in your browser, and a preview shows what will come in, including repeats and anything left out, before anything is saved. <b>Undo</b> removes the whole import.</p>
+    <p><b>From Team Calendars on Data Center:</b> export each calendar with <b>Export to iCalendar</b> and import it here. Leave and travel keep their types, other events come in as Events, people are matched to their Cloud accounts by name, and Jira-linked calendars are left out (they have no dates in the export). If something doesn't come across as expected, send us the file at <a href="mailto:support@kitefold.app">support@kitefold.app</a>.</p>
+
+    <h2 id="from-text">9. Add from text</h2>
+    <p><b>Create</b> → <b>From text…</b> turns plain words into events: paste or type something like “Priya off 3–7 March, team planning with me Thursday 10–11 in Room 2”, choose a calendar and press <b>Read</b>. You get a list of events to check and change; nothing is saved until you press <b>Add</b>, and <b>Undo</b> takes them back out.</p>
+    <ul>
+      <li>It uses Atlassian's own hosted AI (Forge LLMs), so the text never leaves Atlassian, and the app keeps none of it.</li>
+      <li>Up to 4,000 characters at a time, 20 uses a day per person and 500 a month per site.</li>
+      <li>A Confluence admin can turn it off for the whole site in <a href="#settings">settings</a>.</li>
+    </ul>
+
+    <h2 id="rovo">10. The Calendar assistant in Rovo</h2>
+    <p>On sites with Rovo, the <b>Calendar assistant</b> agent answers questions like “who's off next week?” or “who's on call on Friday?”, and can add events and rotas. It reads and adds only as the person asking, so it sees exactly what they can see. Before anything is added, Rovo shows what it will save for you to confirm. It runs on your site's Rovo and its credits; everything else in the app works the same without Rovo.</p>
+
+    <h2 id="settings">11. Settings for Confluence admins</h2>
+    <p><b>Shared Calendar settings</b> is listed with your site's other app settings. Anyone can open it, and only Confluence admins can save:</p>
+    <ul>
+      <li><b>Weeks start on</b> Monday or Sunday, for the week view and Who's out.</li>
+      <li><b>Add from text</b> on or off for the whole site.</li>
+    </ul>
+
+    <h2 id="keys">12. Keyboard shortcuts</h2>
+    <p>On the calendar, when you're not typing in a box: <b>T</b> today; <b>←</b> and <b>→</b> back and forward; <b>M</b>, <b>W</b>, <b>D</b>, <b>L</b> and <b>O</b> for Month, Week, Day, List and Who's out; <b>N</b> (or <b>C</b>) a new event; <b>/</b> search; <b>Esc</b> closes a window or clears the search.</p>
+
+    <h2 id="phones">13. Phones</h2>
+    <p>In a phone's browser the calendar opens on the List view and works as on a computer. The Confluence apps for iPhone and Android don't show app pages yet, so open Shared calendars in your phone's browser instead. If a link keeps opening the Confluence app, paste the address into the browser's address bar.</p>
+
+    <h2 id="limits">14. Limits</h2>
+    <ul>
+      <li>Up to 200 calendars a site, with up to 50 shown at once.</li>
+      <li>Up to 2,000 events in one calendar's month, and 200 repeating events in a calendar.</li>
+      <li>Events up to 31 days long; up to 50 people on an event or a rota.</li>
+    </ul>
+    <p>We tested a site with 49 calendars and 10,000 events: a month opens in about 2 seconds.</p>
+
+    <h2 id="data">15. Your data, and uninstalling</h2>
+    <ul>
+      <li><b>Calendars and events are Confluence content</b> in your own site, in the space they belong to. They follow Confluence's permissions, backups and data residency, and they never leave Atlassian.</li>
+      <li><b>Reads and changes are made as you</b>, so the app can never show or change more than you could yourself.</li>
+      <li><b>The app's own storage</b> holds only the site's settings, when the one-time review note was shown or dismissed, and counts: Add from text uses each month, the app's own calls to Confluence each hour (to stay within Atlassian's limits), and calendars and events added each week. Numbers and dates only: no names, event text or account IDs.</li>
+      <li><b>Uninstalling</b> deletes those settings. Your calendars and events stay in your Confluence site, hidden while the app is uninstalled, and come back as they were if you install it again.</li>
+    </ul>
+
+    <h2 id="faq">16. Common questions</h2>
+
+    <details>
+      <summary>Does it sync with Outlook or Google Calendar?</summary>
+      <p>No. Each event's <b>Add to my calendar</b> gives you a copy to open in Outlook, Google Calendar or Apple Calendar, but there's no live sync or subscribe link. That keeps everything inside Atlassian and needs no Google or Microsoft account.</p>
+    </details>
+
+    <details>
+      <summary>Do I need Confluence Premium?</summary>
+      <p>No. Shared Calendar works on every Confluence Cloud plan, including Free and Standard. (Atlassian's own Team Calendars on Cloud comes with Premium.)</p>
+    </details>
+
+    <details>
+      <summary>Can people who can't edit a space still see its calendars?</summary>
+      <p>Yes, if they can view the space and the calendar isn't restricted to some people. Adding or changing events needs permission to add content in the space, or to be on the calendar's list of people who can change it.</p>
+    </details>
+
+    <details>
+      <summary>Why does someone see fewer events than I do?</summary>
+      <p>Everyone sees only the calendars they're allowed to. A calendar restricted to some people, or in a space they can't view, is left out for them, on the calendar pages, in the macro, in search and in Rovo.</p>
+    </details>
+
+    <details>
+      <summary>The Help link shows a box saying “Opening external page”</summary>
+      <p>That box is Confluence's, shown for any link that leaves Atlassian, from any app. Press Continue to open this page in a new tab.</p>
+    </details>
+
+    <h2 id="support">17. Contact support</h2>
+    <p>Email <a href="mailto:support@kitefold.app">support@kitefold.app</a>. We reply within two working days (UK). Please tell us what you did, what you expected, and what happened; a screenshot helps. See <a href="../../support/">support and service levels</a>.</p>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+      <p style="margin-top:10px">Small, careful apps for Confluence Cloud.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <p><a href="../../task-report/">All-Spaces Task Report</a></p>
+      <p><a href="../../link-health/">Link Health &amp; Cleanup</a></p>
+      <p><a href="../../query-bulk/">Query &amp; Bulk Actions</a></p>
+      <p><a href="../../mermaid/">Mermaid by Kitefold</a></p>
+      <p><a href="../../guides/">Confluence guides</a></p>
+      <p><a href="../../guides/confluence-link-checker/">Free link checker</a></p>
+      <p><a href="../../help/">Help and FAQ</a></p>
+      <p><a href="../../support/">Support and service levels</a></p>
+      <p><a href="../../privacy/">Privacy policy</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Support: <a href="mailto:support@kitefold.app">support@kitefold.app</a></p>
+      <p>General: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a></p>
+      
+    </div>
+    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Kitefold is not affiliated with or endorsed by Atlassian.</p>
+  </div>
+</footer>
+</body>
+</html>
