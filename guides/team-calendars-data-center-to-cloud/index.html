@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving Team Calendars from Confluence Data Center to Cloud | Kitefold</title>
+<meta name="description" content="Data Center ends on 28 March 2029, and Team Calendars on Cloud needs Premium. How to move your calendars to Cloud Premium or Standard, what comes across, and a checklist.">
+<link rel="canonical" href="https://kitefold.app/guides/team-calendars-data-center-to-cloud/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../menu.js"></script>
+<meta property="og:title" content="Moving Team Calendars from Confluence Data Center to Cloud | Kitefold">
+<meta property="og:description" content="Data Center ends on 28 March 2029, and Team Calendars on Cloud needs Premium. How to move your calendars to Cloud Premium or Standard, what comes across, and a checklist.">
+<meta property="og:url" content="https://kitefold.app/guides/team-calendars-data-center-to-cloud/">
+<meta property="og:type" content="article">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="../../">Home</a><a href="../../task-report/">Task Report</a><a href="../../link-health/">Link Health</a><a href="../../query-bulk/">Query &amp; Bulk</a><a href="../../mermaid/">Mermaid</a><a href="../../guides/" aria-current="page">Guides</a><a href="../../help/">Help</a><a href="../../privacy/">Privacy</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="doc">
+  <div class="wrap">
+    <span class="eyebrow"><a href="../">Guides</a></span>
+    <h1>Moving Team Calendars from Confluence Data Center to Cloud</h1>
+    <p class="lead">Confluence Data Center reaches end of life on 28 March 2029. Atlassian's migration assistant can bring your Team Calendars across, but on Cloud, Team Calendars comes only with the Premium and Enterprise plans. Here are the two ways to move your calendars, what comes across, and a checklist for the move.</p>
+
+    <h2 id="dates">The dates that matter</h2>
+    <ul>
+      <li><b>28 March 2029:</b> Data Center reaches end of life. Data Center subscriptions and their Marketplace apps expire that day, and Confluence Data Center becomes read-only.</li>
+      <li><b>30 March 2028:</b> the last day existing customers can buy new Data Center licences, apps or expansions.</li>
+    </ul>
+    <p>So the calendars need a home on Cloud before then, and the plan you choose for Cloud decides which home.</p>
+
+    <h2 id="choose">Two ways to move</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th></th><th>Cloud Premium or Enterprise</th><th>Cloud Free or Standard</th></tr></thead>
+        <tbody>
+          <tr><td>Calendars on Cloud</td><td>Team Calendars, built in</td><td>A calendar app, such as Shared Calendar</td></tr>
+          <tr><td>How they move</td><td>With the spaces, in Atlassian's Confluence Cloud Migration Assistant</td><td>Export each calendar to a file, then import it</td></tr>
+          <tr><td>Jira calendars (sprints, versions, issue dates)</td><td>Their events don't appear on Cloud after the move</td><td>Left out: the export has no dates for them</td></tr>
+          <tr><td>Calendar macros on pages</td><td>Check each page after the move</td><td>Replace with the app's macro</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="premium">To Premium or Enterprise: the migration assistant</h2>
+    <p>Atlassian's <b>Confluence Cloud Migration Assistant</b> (version 3.9.1 or later) migrates Team Calendars data with your spaces. Atlassian notes that the connection between a calendar and Jira changes during the move, and Jira events don't appear on Cloud. Run a trial migration to a test site first, as Atlassian recommends, and look at a few calendars and the pages that show them before the real move.</p>
+    <p>This is the smoothest path if your site is moving to Premium anyway. If it isn't, Premium for calendars alone costs more per user than Standard, for everyone on the site.</p>
+
+    <h2 id="standard">To Free or Standard: export, then import</h2>
+    <h3 id="export">1. Export each calendar from Data Center</h3>
+    <ol>
+      <li>Open the calendar in Data Center (in the space's <b>Calendars</b>, or on <b>My Calendars</b>).</li>
+      <li>Open the <b>⋯</b> menu at the top right of the calendar and choose <b>Export to iCalendar</b>.</li>
+      <li>Save the <code>.ics</code> file, named after its space and calendar, for example <code>HR-Team-leave.ics</code>.</li>
+    </ol>
+    <p>It's one calendar at a time: Data Center has no button to export every calendar at once. Keep Data Center running, and the files, until you've checked the import.</p>
+
+    <h3 id="import">2. Import into Shared Calendar on Cloud</h3>
+    <ol>
+      <li>In the space on Cloud, open <b>Shared calendars</b> and use <b>Create</b> → <b>Calendar</b> to make the calendar again: <b>Team leave</b> for leave calendars, <b>On-call rota</b> or <b>Team events</b> for the rest.</li>
+      <li>Use <b>Create</b> → <b>Import a file…</b>, choose the <code>.ics</code> file and that calendar.</li>
+      <li>Read the preview: how many events, the dates, the repeats found, the people matched, and anything left out and why. Nothing is saved until you press <b>Import</b>.</li>
+      <li>If something looks wrong, <b>Undo</b> removes the whole import, so you can try again.</li>
+    </ol>
+    <p>The import reads the file in your browser and writes to Confluence as you. It follows Team Calendars' documented export format; if a file doesn't come across as you expect, send it to <a href="mailto:support@kitefold.app">support@kitefold.app</a> and we'll look at it.</p>
+
+    <h3 id="what-comes-across">What comes across</h3>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>In Team Calendars</th><th>In Shared Calendar</th></tr></thead>
+        <tbody>
+          <tr><td>Event title, dates and times, all-day events</td><td>The same, in each reader's own time zone; all-day events keep their dates</td></tr>
+          <tr><td>Location and description</td><td>Location, and the description as the event's note</td></tr>
+          <tr><td>Repeating events, with dates removed or changed</td><td>Repeating events, with the same dates removed or changed</td></tr>
+          <tr><td>Leaves and Travel events</td><td>Leave and Travel</td></tr>
+          <tr><td>Other events and birthdays</td><td>Event</td></tr>
+          <tr><td>Your own event types</td><td>One type you choose in the preview: Team Calendars' export writes only “custom”, not the type's name</td></tr>
+          <tr><td>People on an event</td><td>Matched to their Cloud accounts by name; anyone not matched is kept in the note</td></tr>
+          <tr><td>Jira calendars</td><td>Left out and counted in the preview: their export has no dates</td></tr>
+          <tr><td>Reminders, watchers, subscriptions and restrictions</td><td>Not in the file. Set restrictions again in the calendar's <b>Settings</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Limits per import: a 5 MB file and 2,000 events, which covers years of a team's leave. Events longer than 31 days are left out and counted. If a calendar's file is bigger than that, email us before you move it.</p>
+    <div class="note">
+      <p><b>Disclosure:</b> Kitefold makes Shared Calendar, so we're not neutral. It comes to the Atlassian Marketplace in early 2027, well before Data Center's end of life. On Premium, the migration assistant moves Team Calendars with no app.</p>
+    </div>
+
+    <h2 id="checklist">A checklist for the move</h2>
+    <ol>
+      <li><b>List the calendars:</b> every space's calendars, who uses each, and which ones show Jira dates.</li>
+      <li><b>Drop what's finished:</b> old project calendars and past years don't need to move.</li>
+      <li><b>Export and import</b> one calendar first, check it with the people who use it, then do the rest.</li>
+      <li><b>Check a sample</b> of events in each calendar, including a repeating one, against Data Center before you switch.</li>
+      <li><b>Put the calendars back on pages:</b> on each page that showed a Team Calendar, add <b>/calendar</b> and tick the same calendars.</li>
+      <li><b>Tell people where it went:</b> the space's <b>Shared calendars</b> page, and <b>Team calendar</b> in the Apps menu for everything together.</li>
+      <li><b>Keep Data Center read-only</b> for a few weeks, in case something needs looking up.</li>
+    </ol>
+
+    <h2 id="related">Related</h2>
+    <ul>
+      <li><a href="../confluence-team-calendar/">How to set up a team calendar in Confluence for leave, on-call and events</a></li>
+      <li><a href="../confluence-calendar/">How to add a calendar to Confluence Cloud</a></li>
+      <li><a href="../../shared-calendar/help/#import">Shared Calendar help: importing a calendar file</a></li>
+    </ul>
+    <p class="faint">Checked in December 2026. Sources: Atlassian's <a href="https://www.atlassian.com/licensing/data-center-end-of-life" rel="noopener">Data Center end of life FAQ</a>, <a href="https://support.atlassian.com/migration/docs/what-migrates-with-the-confluence-cloud-migration-assistant" rel="noopener">what migrates with the Confluence Cloud Migration Assistant</a>, <a href="https://support.atlassian.com/confluence/kb/how-to-migrate-team-calendars-data-from-server-to-cloud/" rel="noopener">how to migrate Team Calendars data</a> and the <a href="https://www.atlassian.com/software/confluence/pricing" rel="noopener">Confluence plan comparison</a>. Atlassian's tools change often; if something here no longer matches what you see, email <a href="mailto:support@kitefold.app">support@kitefold.app</a> and we'll update it.</p>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+      <p style="margin-top:10px">Small, careful apps for Confluence Cloud.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <p><a href="../../task-report/">All-Spaces Task Report</a></p>
+      <p><a href="../../link-health/">Link Health &amp; Cleanup</a></p>
+      <p><a href="../../query-bulk/">Query &amp; Bulk Actions</a></p>
+      <p><a href="../../mermaid/">Mermaid by Kitefold</a></p>
+      <p><a href="../../guides/">Confluence guides</a></p>
+      <p><a href="../../guides/confluence-link-checker/">Free link checker</a></p>
+      <p><a href="../../help/">Help and FAQ</a></p>
+      <p><a href="../../support/">Support and service levels</a></p>
+      <p><a href="../../privacy/">Privacy policy</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Support: <a href="mailto:support@kitefold.app">support@kitefold.app</a></p>
+      <p>General: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a></p>
+      
+    </div>
+    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Kitefold is not affiliated with or endorsed by Atlassian.</p>
+  </div>
+</footer>
+</body>
+</html>
