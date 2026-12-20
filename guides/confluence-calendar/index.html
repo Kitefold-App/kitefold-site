@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to add a calendar to Confluence Cloud | Kitefold</title>
+<meta name="description" content="Confluence Cloud&#x27;s Team Calendars come only with Premium and Enterprise. Three ways to add a calendar on Free and Standard: embed a Google calendar, a table of dates, or a calendar app.">
+<link rel="canonical" href="https://kitefold.app/guides/confluence-calendar/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../menu.js"></script>
+<meta property="og:title" content="How to add a calendar to Confluence Cloud | Kitefold">
+<meta property="og:description" content="Confluence Cloud&#x27;s Team Calendars come only with Premium and Enterprise. Three ways to add a calendar on Free and Standard: embed a Google calendar, a table of dates, or a calendar app.">
+<meta property="og:url" content="https://kitefold.app/guides/confluence-calendar/">
+<meta property="og:type" content="article">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="../../">Home</a><a href="../../task-report/">Task Report</a><a href="../../link-health/">Link Health</a><a href="../../query-bulk/">Query &amp; Bulk</a><a href="../../mermaid/">Mermaid</a><a href="../../guides/" aria-current="page">Guides</a><a href="../../help/">Help</a><a href="../../privacy/">Privacy</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="doc">
+  <div class="wrap">
+    <span class="eyebrow"><a href="../">Guides</a></span>
+    <h1>How to add a calendar to Confluence Cloud</h1>
+    <p class="lead">Confluence Cloud's own calendars, Team Calendars, come only with the Premium and Enterprise plans. On Free and Standard there are three ways to get a calendar on a page: embed a Google calendar with the iFrame macro, keep a simple table of dates, or add a calendar app from the Marketplace.</p>
+
+    <h2 id="built-in">What Confluence has on its own</h2>
+    <p><b>Team Calendars</b> is Atlassian's calendar for Confluence. It used to be a separate app and is now part of <b>Confluence Premium and Enterprise</b>. It gives each space calendars with event types (leave, travel and your own), Jira dates, and a macro to show a calendar on a page.</p>
+    <p>On <b>Free and Standard</b> sites there's no calendar to add. The <b>Calendars</b> item you may see in a space's sidebar offers a Premium trial, and typing <b>/calendar</b> in the editor finds nothing until an app adds one. Confluence databases have date fields, but they have no calendar view.</p>
+    <p>So the choice on Free and Standard is one of the three below, or moving to Premium.</p>
+
+    <h2 id="google">Without an app: embed a Google calendar</h2>
+    <p>If your team already keeps a shared Google calendar, Confluence's iFrame macro can show it on a page:</p>
+    <ol>
+      <li>In Google Calendar, open the calendar's <b>Settings and sharing</b>, and go to <b>Integrate calendar</b>.</li>
+      <li>Copy the address from <b>Embed code</b> (the part inside <code>src="…"</code>), or press <b>Customise</b> first to choose the view and the time zone it shows.</li>
+      <li>In the Confluence editor, type <b>/iframe</b>, paste the address into the macro's URL field, set a height of about 600 pixels, and publish.</li>
+    </ol>
+    <p><b>Where it falls short:</b> readers only see events if the calendar is public, or if they're signed in to a Google account that can see it; everyone else sees an empty calendar. Events are added in Google, not in Confluence. The embed shows one time zone for everyone. And some calendar sites refuse to be shown inside another page, so the box stays blank: Atlassian's help suggests linking to the calendar instead when that happens.</p>
+    <p>Outlook can publish a calendar as a web link too (in Outlook on the web: <b>Settings</b> → <b>Calendar</b> → <b>Shared calendars</b> → <b>Publish a calendar</b>). Try its HTML link in the iFrame macro the same way, and fall back to a plain link if it stays blank.</p>
+
+    <h2 id="table">Without an app: a table of dates</h2>
+    <p>For a small team, a page with a table can do the job of a leave or events list:</p>
+    <ol>
+      <li>Make a page called, for example, “Team leave 2027”, and add a table with the columns <b>Who</b>, <b>From</b>, <b>To</b> and <b>Notes</b>.</li>
+      <li>Type <b>@</b> to add each person, and <b>/date</b> to add each date, so the dates are real dates, not text.</li>
+      <li>Put the next few months at the top, and keep past rows in an <b>Expand</b> at the bottom.</li>
+    </ol>
+    <p><b>Where it falls short:</b> it's a list, not a calendar. You can't see a week at a glance or spot two people off on the same day, nothing repeats, and two people editing at once can step on each other's rows.</p>
+
+    <h2 id="apps">With an app: a calendar inside Confluence</h2>
+    <p>The Marketplace has several calendar apps for Confluence Cloud. They differ a lot, so check these before installing one:</p>
+    <ul>
+      <li><b>Where the events are kept.</b> Apps with Atlassian's <b>Runs on Atlassian</b> badge keep data inside Atlassian; others store it on the maker's own servers. The listing's Privacy &amp; Security tab says which.</li>
+      <li><b>Whether it needs Google or Microsoft.</b> Some apps show your Google or Outlook calendars in Confluence, and every reader needs that account. Others keep their own calendars in Confluence.</li>
+      <li><b>One view of every space.</b> Can you see every team's calendar together, or only one calendar per page?</li>
+      <li><b>Repeating events and time zones.</b> Weekly meetings and on-call rotas need proper repeats, and spread-out teams need times in each reader's own zone.</li>
+      <li><b>Permissions.</b> Does it follow Confluence's space permissions, so people only see calendars in spaces they can open?</li>
+    </ul>
+
+    <h3 id="shared-calendar">Ours: Shared Calendar</h3>
+    <p>Shared Calendar keeps its calendars in Confluence itself and works on every plan, including Free and Standard. Once a Confluence admin installs it:</p>
+    <ol>
+      <li>Open <b>Team calendar</b> from Confluence's <b>Apps</b> menu. With no calendars yet, it offers <b>Team leave</b>, <b>On-call rota</b> and <b>Team events</b>: pick one, pick a space, and press <b>Create</b>.</li>
+      <li>Click a day, or drag across some times, to add an event. Use <b>Repeat</b> for anything that happens every week or month.</li>
+      <li>To put it on a page, type <b>/calendar</b> in the editor, tick the calendars to show, and publish.</li>
+    </ol>
+    <p>Everyone sees times in their own time zone, and only the calendars they're allowed to. More in the <a href="../../shared-calendar/help/">Shared Calendar help</a>.</p>
+    <div class="note">
+      <p><b>Disclosure:</b> Kitefold makes Shared Calendar, so we're not neutral. It comes to the Atlassian Marketplace in early 2027; Team Calendars on Premium and an embedded Google calendar work today.</p>
+    </div>
+
+    <h2 id="compare">Side by side</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th></th><th>Embedded Google calendar</th><th>Table of dates</th><th>Team Calendars</th><th>Shared Calendar</th></tr></thead>
+        <tbody>
+          <tr><td>Confluence plan</td><td>Any</td><td>Any</td><td>Premium or Enterprise</td><td>Any</td></tr>
+          <tr><td>Needs an app</td><td>No</td><td>No</td><td>No</td><td>Yes (early 2027)</td></tr>
+          <tr><td>Add events in Confluence</td><td>No, in Google</td><td>Yes, as table rows</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Readers need a Google account</td><td>Unless it's public</td><td>No</td><td>No</td><td>No</td></tr>
+          <tr><td>Follows Confluence permissions</td><td>No, Google's</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Each reader's own time zone</td><td>No, one zone</td><td>No times</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Repeating events</td><td>Yes, made in Google</td><td>No</td><td>Yes</td><td>Yes, with rotas</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="related">Related guides</h2>
+    <ul>
+      <li><a href="../confluence-team-calendar/">How to set up a team calendar in Confluence for leave, on-call and events</a></li>
+    </ul>
+    <p class="faint">Checked on Confluence Cloud in December 2026. Sources: Atlassian's <a href="https://www.atlassian.com/software/confluence/pricing" rel="noopener">Confluence plan comparison</a>, its <a href="https://support.atlassian.com/confluence-cloud/docs/insert-the-iframe-macro/" rel="noopener">iFrame macro help</a> and Atlassian Community answers from February and April 2026. Confluence changes often; if something here no longer matches what you see, email <a href="mailto:support@kitefold.app">support@kitefold.app</a> and we'll update it.</p>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+      <p style="margin-top:10px">Small, careful apps for Confluence Cloud.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <p><a href="../../task-report/">All-Spaces Task Report</a></p>
+      <p><a href="../../link-health/">Link Health &amp; Cleanup</a></p>
+      <p><a href="../../query-bulk/">Query &amp; Bulk Actions</a></p>
+      <p><a href="../../mermaid/">Mermaid by Kitefold</a></p>
+      <p><a href="../../guides/">Confluence guides</a></p>
+      <p><a href="../../guides/confluence-link-checker/">Free link checker</a></p>
+      <p><a href="../../help/">Help and FAQ</a></p>
+      <p><a href="../../support/">Support and service levels</a></p>
+      <p><a href="../../privacy/">Privacy policy</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Support: <a href="mailto:support@kitefold.app">support@kitefold.app</a></p>
+      <p>General: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a></p>
+      
+    </div>
+    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Kitefold is not affiliated with or endorsed by Atlassian.</p>
+  </div>
+</footer>
+</body>
+</html>
