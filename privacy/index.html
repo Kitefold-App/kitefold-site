@@ -28,10 +28,10 @@
   <div class="wrap">
     <span class="eyebrow">Privacy</span>
     <h1>Privacy policy</h1>
-    <p class="faint">Last updated 30 November 2026</p>
+    <p class="faint">Last updated 20 December 2026</p>
 
     <div class="note">
-      <p><b>In short:</b> Kitefold's apps run on Atlassian's own platform and send nothing outside Atlassian. The All-Spaces Task Report reads your tasks as the person viewing them and stores only the settings for each weekly digest, plus one site-wide note for its review request. Link Health &amp; Cleanup keeps an index of the links on your site (ids, titles, link targets, file names and sizes, never page text) in Atlassian's storage for the app, and checks everything it shows as the person viewing it. Query &amp; Bulk Actions searches and changes Confluence as the person using it, in their browser, and stores only saved searches, one setting and usage counts; its optional plain-English search uses an AI model hosted by Atlassian that never sees page content. Mermaid by Kitefold draws diagrams from text that lives in your pages, in your browser, and stores only one site-wide note for its review request. This website uses no cookies and no tracking.</p>
+      <p><b>In short:</b> Kitefold's apps run on Atlassian's own platform and send nothing outside Atlassian. The All-Spaces Task Report reads your tasks as the person viewing them and stores only the settings for each weekly digest, plus one site-wide note for its review request. Link Health &amp; Cleanup keeps an index of the links on your site (ids, titles, link targets, file names and sizes, never page text) in Atlassian's storage for the app, and checks everything it shows as the person viewing it. Query &amp; Bulk Actions searches and changes Confluence as the person using it, in their browser, and stores only saved searches, one setting and usage counts; its optional plain-English search uses an AI model hosted by Atlassian that never sees page content. Mermaid by Kitefold draws diagrams from text that lives in your pages, in your browser, and stores only one site-wide note for its review request. Shared Calendar keeps your calendars as Confluence content in your own site, reads and changes them as the person using it, and stores only settings and counts; its optional Add from text uses an AI model hosted by Atlassian. This website uses no cookies and no tracking.</p>
     </div>
 
     <nav class="toc" aria-label="On this page">
@@ -41,6 +41,7 @@
         <li><a href="#link-health">The Link Health &amp; Cleanup app</a></li>
         <li><a href="#query-bulk">The Query &amp; Bulk Actions app</a></li>
         <li><a href="#mermaid">The Mermaid by Kitefold app</a></li>
+        <li><a href="#shared-calendar">The Shared Calendar app</a></li>
         <li><a href="#licences">Licences and purchases</a></li>
         <li><a href="#support">Support emails</a></li>
         <li><a href="#website">This website</a></li>
@@ -230,17 +231,69 @@
     <h3>Uninstalling</h3>
     <p>Your diagram text stays in your pages as the macro's settings (the macro shows Confluence's unknown-macro placeholder until the app is installed again). Atlassian deletes the one record per site under its retention rules for Forge apps.</p>
 
-    <h2 id="licences">6. Licences and purchases</h2>
+    <h2 id="shared-calendar">6. The Shared Calendar app</h2>
+    <p class="faint">Shared Calendar comes to the Atlassian Marketplace in early 2027.</p>
+
+    <h3>Where it runs</h3>
+    <p>Like all Kitefold apps, it's built on Atlassian Forge and runs inside the same Atlassian cloud as your Confluence site. Kitefold has no servers of its own, and the app makes no calls to any service outside Atlassian.</p>
+
+    <h3>What it reads</h3>
+    <p>The app reads Confluence <b>as the person using it</b>, mostly in their browser: the calendars and events they can see, the names of the spaces that hold them, the names and pictures of the people on events, the title of a page linked to an event, and, when someone limits who can change a calendar, the names of people and groups they pick. It never sees more than that person can.</p>
+
+    <h3>What it changes</h3>
+    <ul>
+      <li>Only what the person chooses, as that person, so Confluence refuses anything they aren't allowed to change: <b>calendars, events and rotas</b> they add, change, move or delete, and the <b>restrictions</b> they set on a calendar. Deleting uses Confluence's own delete, so a space admin can restore it from the space's trash. It never edits pages.</li>
+    </ul>
+
+    <h3>Where your calendars are kept</h3>
+    <p>In your own Confluence site, as Confluence content in each calendar's space, so they follow Confluence's permissions, backups and data residency. Each event holds its text (title, place, note), its dates and the Atlassian account IDs of the people on it and of who made or last changed it. Kitefold never receives them.</p>
+
+    <h3>What the app stores</h3>
+    <p>In Atlassian's Forge storage for the app:</p>
+    <ul>
+      <li>the site's settings: which day weeks start on, and whether Add from text is on</li>
+      <li>one note for the one-time review request: a count of events added until it's due, and when it was shown and dismissed</li>
+      <li>counts with no personal data: Add from text uses each month, the app's own calls to Confluence each hour (to stay within Atlassian's limits), and calendars and events added each week</li>
+    </ul>
+    <p>It stores no account IDs, names or event text. In the person's own browser it keeps their view, hidden calendars, filters and calendar order, and how many times they've used Add from text that day.</p>
+
+    <h3 id="shared-calendar-ai">Add from text (AI)</h3>
+    <p>When someone uses Add from text, the note they paste or type, today's date, their time zone, the names of the calendars and event types, and the names of people on your site that appear in the note are sent to an AI model hosted by Atlassian inside its own platform (Forge LLMs). The AI suggests events, which the person checks and changes before anything is saved. Kitefold doesn't store or log what anyone types, and nothing is sent to an AI service outside Atlassian. A Confluence admin can turn Add from text off for the whole site. Forge LLMs handle these requests as described for <a href="#query-bulk-ai">Ask in plain English</a> above: not stored by Atlassian or the model provider, never used to train AI models, and processed by Atlassian in a single region for now.</p>
+
+    <h3>The Calendar assistant (Rovo)</h3>
+    <p>On sites with Rovo, the Calendar assistant runs in your site's own Rovo, under Atlassian's terms. It reads and adds events only as the person asking, and Rovo shows what it will save before anything is added.</p>
+
+    <h3 id="shared-calendar-data-residency">Data residency</h3>
+    <ul>
+      <li><b>In scope for data residency:</b> the settings, review note and counts listed above, kept in Atlassian's Forge hosted storage, so they follow the data residency location your organisation has chosen for its Atlassian apps.</li>
+      <li><b>Out of scope:</b> your calendars and events are Confluence content and follow your Confluence site's location. Add from text requests are processed by Atlassian's hosted AI and not stored.</li>
+    </ul>
+
+    <h3>Logs</h3>
+    <p>The app's technical logs, kept by Atlassian for a limited time, record counts, timings, token totals, error codes and whether the site is on a trial. Each week's counts of calendars created and events added are written there too, and Kitefold can read them unless your admin has turned log sharing off. They never include names, event text, account IDs or what anyone types.</p>
+
+    <h3>Uninstalling</h3>
+    <p>Atlassian deletes the app's own storage under its retention rules for Forge apps. Your calendars and events stay in your Confluence site, hidden while the app is uninstalled, and come back as they were if you install it again. To remove them for good, delete the calendars before uninstalling.</p>
+
+    <h3>What the app doesn't do</h3>
+    <ul>
+      <li>It doesn't send your data outside Atlassian.</li>
+      <li>It doesn't connect to Google, Microsoft or any other calendar service.</li>
+      <li>It doesn't use analytics, tracking or advertising.</li>
+      <li>It doesn't sell or share your data.</li>
+    </ul>
+
+    <h2 id="licences">7. Licences and purchases</h2>
     <p>The apps are sold through the Atlassian Marketplace, and Atlassian handles all payments. We never see card or bank details. Atlassian shares licence information with us, which can include your organisation's name, your Confluence site address, and the names and email addresses of your technical and billing contacts. We use it only to manage licences, provide support and send important notices about the app. We keep it while your licence is active and afterwards for as long as the law requires us to keep business records (usually up to 6 years).</p>
 
-    <h2 id="support">7. Support emails</h2>
+    <h2 id="support">8. Support emails</h2>
     <p>If you email us, we receive your name, email address and whatever you send, and use it only to help you (our <a href="../support/">support hours and response times</a>). We keep support emails for up to 2 years after the conversation ends, unless they're part of a business record we must keep for longer. Please don't send passwords, API tokens or confidential content.</p>
 
-    <h2 id="website">8. This website</h2>
+    <h2 id="website">9. This website</h2>
     <p>kitefold.app sets no cookies and uses no analytics, tracking, adverts, embedded videos, external fonts or third-party scripts. It's hosted on GitHub Pages, run by GitHub, Inc. Like any web host, GitHub may record visitors' IP addresses in its server logs for security and to run the service; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub's privacy statement</a>. We don't receive or use those logs.</p>
     <p>The <a href="../guides/confluence-link-checker/">free Confluence link checker</a> runs entirely in your browser. Whatever you paste into it stays on your device: it isn't uploaded, stored or sent anywhere, and the page makes no network requests of its own.</p>
 
-    <h2 id="basis">9. Why we're allowed to use data</h2>
+    <h2 id="basis">10. Why we're allowed to use data</h2>
     <p>Under UK data protection law (the UK GDPR and the Data Protection Act 2018), we rely on:</p>
     <ul>
       <li><b>Legitimate interests</b>: to provide the app's features your organisation chose to use, to fix problems, and to keep this website working and secure.</li>
@@ -248,20 +301,20 @@
       <li><b>Legal obligation</b>: to keep business and tax records.</li>
     </ul>
 
-    <h2 id="sharing">10. Who else is involved</h2>
+    <h2 id="sharing">11. Who else is involved</h2>
     <ul>
-      <li><b>Atlassian</b> hosts and runs the apps, handles Marketplace purchases and processes your Confluence data under its own terms. For Query &amp; Bulk Actions' plain-English search, Atlassian also runs the AI model (Forge LLMs) on Amazon Bedrock, one of Atlassian's listed sub-processors.</li>
+      <li><b>Atlassian</b> hosts and runs the apps, handles Marketplace purchases and processes your Confluence data under its own terms. For Query &amp; Bulk Actions' plain-English search and Shared Calendar's Add from text, Atlassian also runs the AI model (Forge LLMs) on Amazon Bedrock, one of Atlassian's listed sub-processors.</li>
       <li><b>Hostinger</b> provides our email service, so support emails are stored with them.</li>
       <li><b>GitHub</b> hosts this website.</li>
     </ul>
     <p>These providers may process data outside the UK. They use their own legal safeguards for international transfers. We don't share personal data with anyone else unless the law requires it.</p>
 
-    <h2 id="rights">11. Your rights</h2>
+    <h2 id="rights">12. Your rights</h2>
     <p>You have the right to ask for a copy of your personal data, and to ask us to correct it, delete it, restrict how we use it or stop using it. Email <a href="mailto:hello@kitefold.app">hello@kitefold.app</a> and we'll reply within one month.</p>
-    <p>Your Confluence content belongs to your organisation, so for data inside your Confluence site (such as tasks, digest pages, Link Health's index or Query &amp; Bulk Actions' saved searches), please contact your organisation's Confluence admin first.</p>
+    <p>Your Confluence content belongs to your organisation, so for data inside your Confluence site (such as tasks, digest pages, Link Health's index, Query &amp; Bulk Actions' saved searches or Shared Calendar's calendars), please contact your organisation's Confluence admin first.</p>
     <p>If you're unhappy with how we've handled your data, you can complain to the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">ico.org.uk/make-a-complaint</a> or on 0303 123 1113. We'd appreciate the chance to put things right first.</p>
 
-    <h2 id="changes">12. Changes to this policy</h2>
+    <h2 id="changes">13. Changes to this policy</h2>
     <p>If an app or this website starts using data differently, we'll update this page and the date at the top before the change takes effect. Significant changes will also be noted in the app's Marketplace listing.</p>
   </div>
 </div>
