@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to track leave and run an on-call rota in Confluence | Kitefold</title>
+<meta name="description" content="Track who's out of office and run a weekly on-call rota in Confluence Cloud: a page table, Team Calendars on Premium, or a calendar app on any plan, with the habits that keep both right.">
+<link rel="canonical" href="https://kitefold.app/guides/confluence-leave-and-on-call-rota/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../menu.js"></script>
+<meta property="og:title" content="How to track leave and run an on-call rota in Confluence | Kitefold">
+<meta property="og:description" content="Track who's out of office and run a weekly on-call rota in Confluence Cloud: a page table, Team Calendars on Premium, or a calendar app on any plan, with the habits that keep both right.">
+<meta property="og:url" content="https://kitefold.app/guides/confluence-leave-and-on-call-rota/">
+<meta property="og:type" content="article">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main"><a href="../../">Home</a><a href="../../task-report/">Task Report</a><a href="../../link-health/">Link Health</a><a href="../../query-bulk/">Query &amp; Bulk</a><a href="../../mermaid/">Mermaid</a><a href="../../guides/" aria-current="page">Guides</a><a href="../../help/">Help</a><a href="../../privacy/">Privacy</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="doc">
+  <div class="wrap">
+    <span class="eyebrow"><a href="../">Guides</a></span>
+    <h1>How to track leave and run an on-call rota in Confluence</h1>
+    <p class="lead">Two questions come up every week: who's out of office, and who's on call. Here's how to answer both from one place in Confluence Cloud, with what each approach costs you, and the habits that keep the answers right.</p>
+
+    <h2 id="what">What you're after</h2>
+    <ul>
+      <li><b>Who's out, at a glance:</b> leave, time off and travel by person and date, so “is anyone off on Friday?” takes seconds.</li>
+      <li><b>Who's on call, without retyping it:</b> people take turns in order, week by week, and a swap changes one week, not the whole list.</li>
+      <li><b>One place for both,</b> on the team's home page, where people already look.</li>
+      <li><b>Only the people who should see it,</b> decided by Confluence's own permissions.</li>
+    </ul>
+
+    <h2 id="table">On any plan, for free: a table on a page</h2>
+    <p>A page with a table of name, from, to and type works on every plan and needs nothing installed. Sort it by date and link it from the team's home page.</p>
+    <p>It starts to hurt as the team grows: there's no calendar view, so “who's out on Friday?” means reading every row; an on-call rota has to be typed out week by week, and one swap means editing several rows; and nobody is reminded to remove last month's entries.</p>
+
+    <h2 id="premium">On Premium or Enterprise: Team Calendars</h2>
+    <p>Confluence Premium and Enterprise include <b>Team Calendars</b>, which has leave and travel event types and can sit on a page. If your site is already on Premium, start there. If it's on Free or Standard, moving the whole site to Premium for a calendar is a big step, because Premium is priced per user for everyone on the site. Our <a href="../confluence-calendar/">guide to calendars in Confluence Cloud</a> compares the options on each plan.</p>
+
+    <h2 id="shared-calendar">On any plan: Shared Calendar</h2>
+    <p>Shared Calendar is our app for exactly these two jobs on Free and Standard. Once a Confluence admin has installed it:</p>
+    <h3 id="leave">Set up the leave calendar</h3>
+    <ol>
+      <li>On the team space's <b>Shared calendars</b> page, choose <b>Create → Calendar</b> and start from <b>Team leave</b>.</li>
+      <li>Add leave by clicking a day, or paste a note into <b>Create → From text…</b> (“Priya off 3–7 March, Sam off the 10th”) and check the events before anything is saved.</li>
+      <li>Put the person on each leave event, not just in its title. That's what puts it on their row in <b>Who's out</b>.</li>
+      <li>Open <b>Who's out</b> to see a row per person over two weeks or a month, with their leave, travel and on-call turns. That's your out-of-office view.</li>
+    </ol>
+    <h3 id="rota">Set up the on-call rota</h3>
+    <ol>
+      <li>Choose <b>Create → Rota</b>. It starts as “On call”, all day, Monday to Sunday, every week on Monday. Change the days or make it timed if your handover is, say, Monday 09:00 to Monday 09:00.</li>
+      <li>Under <b>People, in turn</b>, add the people in order. The form shows the next turns (“Mon 4 Jan Priya Shah · Mon 11 Jan Sam Okafor · …”) before you save. For a fortnightly rota, set it to repeat every 2 weeks.</li>
+      <li>Each turn shows on the calendar with the person's name (“On call · Sam Okafor”), on their row in Who's out, and in search.</li>
+      <li><b>Swaps:</b> open one date and use <b>On this date (swap with someone)</b>. Only that date changes.</li>
+      <li><b>New starter or leaver:</b> open the first date it should apply from and change the people. The change applies from that date on; past turns never change.</li>
+      <li>Each person can use <b>Add to my calendar → My turns in the next 12 months</b> to put their own turns in Outlook or Google. It's a copy, so a later swap needs adding again.</li>
+    </ol>
+    <h3 id="page">Put both on the team's page</h3>
+    <p>Edit the team's home page, type <b>/calendar</b>, tick the leave and on-call calendars, and choose <b>Upcoming list</b> for a short “who's out and who's on call next” list, or <b>Month</b>. Each reader sees only the calendars Confluence lets them see.</p>
+    <p>Where your site has Rovo, the <b>Calendar assistant</b> answers “who's off next week?” and “who's on call this month?” in Rovo chat, and can add leave or set up a rota after showing you what it will save. Full details in the <a href="../../shared-calendar/help/">Shared Calendar help</a>.</p>
+    <div class="note">
+      <p><b>Disclosure:</b> Kitefold makes Shared Calendar, so we're not neutral. It comes to the Atlassian Marketplace in early 2027; a page table and Team Calendars on Premium work today.</p>
+    </div>
+
+    <h2 id="habits">Habits that keep it right</h2>
+    <ul>
+      <li><b>Keep reasons out.</b> “Sam on leave” is enough. A calendar most of the company can see is no place for medical or personal reasons.</li>
+      <li><b>Agree a handover time</b> and put it in the rota (Monday 09:00 is common), so nobody wonders who has the weekend.</li>
+      <li><b>One owner for the order,</b> anyone for swaps. Swaps are one date; the order changes from a date on.</li>
+      <li><b>Check Who's out against the rota</b> each month: someone on leave during their on-call week needs a swap before it comes round.</li>
+      <li><b>Bank holidays</b> as all-day events in the team events calendar, so they sit on the right date for everyone, and agree who covers them.</li>
+      <li><b>Paging stays in your paging tool.</b> If you use an incident or paging tool, keep alerts there; the Confluence rota is the team's shared view of who's on.</li>
+    </ul>
+
+    <h2 id="related">Related guides</h2>
+    <ul>
+      <li><a href="../confluence-team-calendar/">How to set up a team calendar in Confluence for leave, on-call and events</a></li>
+      <li><a href="../confluence-calendar/">How to add a calendar to Confluence Cloud</a></li>
+      <li><a href="../team-calendars-data-center-to-cloud/">Moving Team Calendars from Confluence Data Center to Cloud</a></li>
+    </ul>
+    <p class="faint">Checked on Confluence Cloud in December 2026. Sources: Atlassian's <a href="https://www.atlassian.com/software/confluence/pricing" rel="noopener">Confluence plan comparison</a>. Confluence changes often; if something here no longer matches what you see, email <a href="mailto:support@kitefold.app">support@kitefold.app</a> and we'll update it.</p>
+  </div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
+      <p style="margin-top:10px">Small, careful apps for Confluence Cloud.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <p><a href="../../task-report/">All-Spaces Task Report</a></p>
+      <p><a href="../../link-health/">Link Health &amp; Cleanup</a></p>
+      <p><a href="../../query-bulk/">Query &amp; Bulk Actions</a></p>
+      <p><a href="../../mermaid/">Mermaid by Kitefold</a></p>
+      <p><a href="../../guides/">Confluence guides</a></p>
+      <p><a href="../../guides/confluence-link-checker/">Free link checker</a></p>
+      <p><a href="../../help/">Help and FAQ</a></p>
+      <p><a href="../../support/">Support and service levels</a></p>
+      <p><a href="../../privacy/">Privacy policy</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Support: <a href="mailto:support@kitefold.app">support@kitefold.app</a></p>
+      <p>General: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a></p>
+      
+    </div>
+    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Kitefold is not affiliated with or endorsed by Atlassian.</p>
+  </div>
+</footer>
+</body>
+</html>
