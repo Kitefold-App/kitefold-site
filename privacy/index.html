@@ -20,7 +20,7 @@
   <div class="wrap">
     <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
-    <nav class="nav" id="site-nav" aria-label="Main"><a href="../">Home</a><a href="../task-report/">Task Report</a><a href="../link-health/">Link Health</a><a href="../query-bulk/">Query &amp; Bulk</a><a href="../mermaid/">Mermaid</a><a href="../guides/">Guides</a><a href="../help/">Help</a><a href="../privacy/" aria-current="page">Privacy</a></nav>
+    <nav class="nav" id="site-nav" aria-label="Main"><div class="nav-drop"><button type="button" class="nav-btn" aria-expanded="false" aria-controls="nav-apps">Apps</button><div class="nav-panel" id="nav-apps"><div class="nav-group"><span class="nav-group-title">For Confluence Cloud</span><a href="../task-report/">All-Spaces Task Report</a><a href="../link-health/">Link Health &amp; Cleanup</a><a href="../query-bulk/">Query &amp; Bulk Actions</a><a href="../mermaid/">Mermaid by Kitefold</a><a href="../shared-calendar/">Shared Calendar<small>Coming early 2027</small></a></div><div class="nav-group"><span class="nav-group-title">For Windows</span><a href="../kitelist/">Kitelist<small>Coming spring 2027</small></a></div></div></div><a class="nav-top" href="../guides/">Guides</a><div class="nav-drop"><button type="button" class="nav-btn current" aria-expanded="false" aria-controls="nav-help">Help</button><div class="nav-panel" id="nav-help"><div class="nav-group"><a href="../help/">Help and FAQ</a><a href="../support/">Support and service levels</a><a href="../privacy/" aria-current="page">Privacy policy</a></div></div></div></nav>
   </div>
 </header>
 <main id="main">
@@ -28,7 +28,7 @@
   <div class="wrap">
     <span class="eyebrow">Privacy</span>
     <h1>Privacy policy</h1>
-    <p class="faint">Last updated 20 December 2026</p>
+    <p class="faint">Last updated 27 December 2026</p>
 
     <div class="note">
       <p><b>In short:</b> Kitefold's apps run on Atlassian's own platform and send nothing outside Atlassian. The All-Spaces Task Report reads your tasks as the person viewing them and stores only the settings for each weekly digest, plus one site-wide note for its review request. Link Health &amp; Cleanup keeps an index of the links on your site (ids, titles, link targets, file names and sizes, never page text) in Atlassian's storage for the app, and checks everything it shows as the person viewing it. Query &amp; Bulk Actions searches and changes Confluence as the person using it, in their browser, and stores only saved searches, one setting and usage counts; its optional plain-English search uses an AI model hosted by Atlassian that never sees page content. Mermaid by Kitefold draws diagrams from text that lives in your pages, in your browser, and stores only one site-wide note for its review request. Shared Calendar keeps your calendars as Confluence content in your own site, reads and changes them as the person using it, and stores only settings and counts; its optional Add from text uses an AI model hosted by Atlassian. This website uses no cookies and no tracking.</p>
@@ -56,6 +56,7 @@
     <p>Kitefold is a sole trader business in the United Kingdom. In this policy, “Kitefold”, “we” and “us” mean Kitefold.</p>
     <p>Contact: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a> (support questions: support@kitefold.app)</p>
     <p>This policy covers Kitefold's Confluence apps (All-Spaces Task Report, Link Health &amp; Cleanup and Query &amp; Bulk Actions, all for Confluence Cloud), our support email and this website (kitefold.app).</p>
+    <p>Kitelist, our task app for Windows, has its own <a href="../kitelist/privacy/">Kitelist privacy policy</a>.</p>
 
     <h2 id="app">2. The All-Spaces Task Report app</h2>
 
@@ -324,27 +325,22 @@
   <div class="wrap">
     <div>
       <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
-      <p style="margin-top:10px">Small, careful apps for Confluence Cloud.</p>
+      <p style="margin-top:10px">Small, careful apps for Confluence Cloud and Windows.</p>
     </div>
     <div>
-      <h4>Pages</h4>
-      <p><a href="../task-report/">All-Spaces Task Report</a></p>
-      <p><a href="../link-health/">Link Health &amp; Cleanup</a></p>
-      <p><a href="../query-bulk/">Query &amp; Bulk Actions</a></p>
-      <p><a href="../mermaid/">Mermaid by Kitefold</a></p>
-      <p><a href="../guides/">Confluence guides</a></p>
-      <p><a href="../guides/confluence-link-checker/">Free link checker</a></p>
-      <p><a href="../help/">Help and FAQ</a></p>
-      <p><a href="../support/">Support and service levels</a></p>
-      <p><a href="../privacy/">Privacy policy</a></p>
+      <h4>Apps</h4>
+      <p><a href="../task-report/">All-Spaces Task Report</a></p><p><a href="../link-health/">Link Health &amp; Cleanup</a></p><p><a href="../query-bulk/">Query &amp; Bulk Actions</a></p><p><a href="../mermaid/">Mermaid by Kitefold</a></p><p><a href="../shared-calendar/">Shared Calendar</a></p><p><a href="../kitelist/">Kitelist</a></p>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <p><a href="../guides/">Guides</a></p><p><a href="../guides/confluence-link-checker/">Free link checker</a></p><p><a href="../help/">Help and FAQ</a></p><p><a href="../support/">Support and service levels</a></p><p><a href="../privacy/">Privacy policy</a></p>
     </div>
     <div>
       <h4>Contact</h4>
       <p>Support: <a href="mailto:support@kitefold.app">support@kitefold.app</a></p>
       <p>General: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a></p>
-      
     </div>
-    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Kitefold is not affiliated with or endorsed by Atlassian.</p>
+    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Microsoft, Windows and Microsoft To Do are trademarks of the Microsoft group of companies. Kitefold is not affiliated with or endorsed by Atlassian or Microsoft.</p>
   </div>
 </footer>
 </body>

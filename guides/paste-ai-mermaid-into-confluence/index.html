@@ -20,7 +20,7 @@
   <div class="wrap">
     <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
-    <nav class="nav" id="site-nav" aria-label="Main"><a href="../../">Home</a><a href="../../task-report/">Task Report</a><a href="../../link-health/">Link Health</a><a href="../../query-bulk/">Query &amp; Bulk</a><a href="../../mermaid/">Mermaid</a><a href="../../guides/" aria-current="page">Guides</a><a href="../../help/">Help</a><a href="../../privacy/">Privacy</a></nav>
+    <nav class="nav" id="site-nav" aria-label="Main"><div class="nav-drop"><button type="button" class="nav-btn" aria-expanded="false" aria-controls="nav-apps">Apps</button><div class="nav-panel" id="nav-apps"><div class="nav-group"><span class="nav-group-title">For Confluence Cloud</span><a href="../../task-report/">All-Spaces Task Report</a><a href="../../link-health/">Link Health &amp; Cleanup</a><a href="../../query-bulk/">Query &amp; Bulk Actions</a><a href="../../mermaid/">Mermaid by Kitefold</a><a href="../../shared-calendar/">Shared Calendar<small>Coming early 2027</small></a></div><div class="nav-group"><span class="nav-group-title">For Windows</span><a href="../../kitelist/">Kitelist<small>Coming spring 2027</small></a></div></div></div><a class="nav-top current" href="../../guides/">Guides</a><div class="nav-drop"><button type="button" class="nav-btn" aria-expanded="false" aria-controls="nav-help">Help</button><div class="nav-panel" id="nav-help"><div class="nav-group"><a href="../../help/">Help and FAQ</a><a href="../../support/">Support and service levels</a><a href="../../privacy/">Privacy policy</a></div></div></div></nav>
   </div>
 </header>
 <main id="main">
@@ -32,7 +32,7 @@
 
     <h2 id="prompt">1. Ask for Mermaid, and say how you want it</h2>
     <p>Ask for a named diagram type (flowchart, sequence diagram, ER diagram, Gantt chart) and the direction, and ask for the code alone. This prompt works in ChatGPT, Claude, Copilot and Gemini:</p>
-    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">Draw this as a Mermaid flowchart, top to bottom.
+    <pre tabindex="0" style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">Draw this as a Mermaid flowchart, top to bottom.
 Reply with only the Mermaid code in a ```mermaid block.
 Put any label that has brackets, colons or quotes in double quotes.
 Don't add style, classDef, click or %%{init}%% lines.
@@ -48,7 +48,7 @@ The process: &lt;describe it here&gt;</code></pre>
       <li>Check the drawing on the right, fix anything it flags, and press <b>Save</b>.</li>
     </ol>
     <p>A whole reply like this one pastes as it is:</p>
-    <pre style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">Here's a flowchart of the approval process:
+    <pre tabindex="0" style="white-space:pre;overflow-x:auto;max-width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0"><code style="background:none;padding:0">Here's a flowchart of the approval process:
 
 ```mermaid
 flowchart TD
@@ -66,7 +66,7 @@ Let me know if you'd like any changes!</code></pre>
 
     <h3 id="brackets">Brackets or a colon inside a label</h3>
     <p>Mermaid reads <code>(</code>, <code>[</code> and <code>{</code> inside a label as the start of a new shape. Put the label in double quotes.</p>
-    <div class="table-scroll">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways">
       <table>
         <thead><tr><th>Broken</th><th>Fixed</th></tr></thead>
         <tbody>
@@ -77,7 +77,7 @@ Let me know if you'd like any changes!</code></pre>
 
     <h3 id="end">A step called "end"</h3>
     <p><code>end</code> closes a subgraph, so it can't be a step's id. Use another id and put "End" in the label.</p>
-    <div class="table-scroll">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways">
       <table>
         <thead><tr><th>Broken</th><th>Fixed</th></tr></thead>
         <tbody>
@@ -88,7 +88,7 @@ Let me know if you'd like any changes!</code></pre>
 
     <h3 id="spaces">Spaces in a step's id</h3>
     <p>A step's id is one word. Give each step a short id and put the words in its label.</p>
-    <div class="table-scroll">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways">
       <table>
         <thead><tr><th>Broken</th><th>Fixed</th></tr></thead>
         <tbody>
@@ -99,7 +99,7 @@ Let me know if you'd like any changes!</code></pre>
 
     <h3 id="arrows">A one-dash arrow</h3>
     <p>Flowchart arrows have at least two dashes: <code>--&gt;</code>. The one-dash <code>-&gt;</code> is a sequence-diagram arrow and breaks a flowchart.</p>
-    <div class="table-scroll">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways">
       <table>
         <thead><tr><th>Broken</th><th>Fixed</th></tr></thead>
         <tbody>
@@ -133,27 +133,22 @@ Let me know if you'd like any changes!</code></pre>
   <div class="wrap">
     <div>
       <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
-      <p style="margin-top:10px">Small, careful apps for Confluence Cloud.</p>
+      <p style="margin-top:10px">Small, careful apps for Confluence Cloud and Windows.</p>
     </div>
     <div>
-      <h4>Pages</h4>
-      <p><a href="../../task-report/">All-Spaces Task Report</a></p>
-      <p><a href="../../link-health/">Link Health &amp; Cleanup</a></p>
-      <p><a href="../../query-bulk/">Query &amp; Bulk Actions</a></p>
-      <p><a href="../../mermaid/">Mermaid by Kitefold</a></p>
-      <p><a href="../../guides/">Confluence guides</a></p>
-      <p><a href="../../guides/confluence-link-checker/">Free link checker</a></p>
-      <p><a href="../../help/">Help and FAQ</a></p>
-      <p><a href="../../support/">Support and service levels</a></p>
-      <p><a href="../../privacy/">Privacy policy</a></p>
+      <h4>Apps</h4>
+      <p><a href="../../task-report/">All-Spaces Task Report</a></p><p><a href="../../link-health/">Link Health &amp; Cleanup</a></p><p><a href="../../query-bulk/">Query &amp; Bulk Actions</a></p><p><a href="../../mermaid/">Mermaid by Kitefold</a></p><p><a href="../../shared-calendar/">Shared Calendar</a></p><p><a href="../../kitelist/">Kitelist</a></p>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <p><a href="../../guides/">Guides</a></p><p><a href="../../guides/confluence-link-checker/">Free link checker</a></p><p><a href="../../help/">Help and FAQ</a></p><p><a href="../../support/">Support and service levels</a></p><p><a href="../../privacy/">Privacy policy</a></p>
     </div>
     <div>
       <h4>Contact</h4>
       <p>Support: <a href="mailto:support@kitefold.app">support@kitefold.app</a></p>
       <p>General: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a></p>
-      
     </div>
-    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Kitefold is not affiliated with or endorsed by Atlassian.</p>
+    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Microsoft, Windows and Microsoft To Do are trademarks of the Microsoft group of companies. Kitefold is not affiliated with or endorsed by Atlassian or Microsoft.</p>
   </div>
 </footer>
 </body>

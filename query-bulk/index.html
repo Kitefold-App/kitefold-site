@@ -20,7 +20,7 @@
   <div class="wrap">
     <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
-    <nav class="nav" id="site-nav" aria-label="Main"><a href="../">Home</a><a href="../task-report/">Task Report</a><a href="../link-health/">Link Health</a><a href="../query-bulk/" aria-current="page">Query &amp; Bulk</a><a href="../mermaid/">Mermaid</a><a href="../guides/">Guides</a><a href="../help/">Help</a><a href="../privacy/">Privacy</a></nav>
+    <nav class="nav" id="site-nav" aria-label="Main"><div class="nav-drop"><button type="button" class="nav-btn current" aria-expanded="false" aria-controls="nav-apps">Apps</button><div class="nav-panel" id="nav-apps"><div class="nav-group"><span class="nav-group-title">For Confluence Cloud</span><a href="../task-report/">All-Spaces Task Report</a><a href="../link-health/">Link Health &amp; Cleanup</a><a href="../query-bulk/" aria-current="page">Query &amp; Bulk Actions</a><a href="../mermaid/">Mermaid by Kitefold</a><a href="../shared-calendar/">Shared Calendar<small>Coming early 2027</small></a></div><div class="nav-group"><span class="nav-group-title">For Windows</span><a href="../kitelist/">Kitelist<small>Coming spring 2027</small></a></div></div></div><a class="nav-top" href="../guides/">Guides</a><div class="nav-drop"><button type="button" class="nav-btn" aria-expanded="false" aria-controls="nav-help">Help</button><div class="nav-panel" id="nav-help"><div class="nav-group"><a href="../help/">Help and FAQ</a><a href="../support/">Support and service levels</a><a href="../privacy/">Privacy policy</a></div></div></div></nav>
   </div>
 </header>
 <main id="main">
@@ -213,7 +213,7 @@
       <li>The run changes 4 items at a time, as you, and shows its progress. Keep the tab open until it finishes; <b>Stop</b> stops it between items.</li>
       <li>Each item then shows <b>Done</b>, <b>Skipped</b> (for example it already had the label), <b>Refused</b> (Confluence didn't allow it, usually because you can't edit that page) or <b>Failed</b> (with Confluence's message). <b>Download results (CSV)</b> saves the list.</li>
     </ol>
-    <div class="table-scroll">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways">
       <table>
         <thead><tr><th>Action</th><th>What it does</th></tr></thead>
         <tbody>
@@ -249,7 +249,7 @@
       <li>an <code>images</code> folder in each space folder holding the images the pages show, named with the id of the page each one is on. The pages link to them, so they show in any Markdown editor, offline;</li>
       <li><code>export-report.md</code>, which lists every item with its result and anything that wasn't converted.</li>
     </ul>
-    <div class="table-scroll">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways">
       <table>
         <thead><tr><th>In Confluence</th><th>In the Markdown file</th></tr></thead>
         <tbody>
@@ -356,27 +356,22 @@
   <div class="wrap">
     <div>
       <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 13l12 17z" fill="var(--accent)"/><path d="M16 2l12 11-12 17z" fill="var(--accent-ink)"/><path d="M4 13h24" stroke="var(--bg)" stroke-width="1.4"/></svg><span>Kitefold</span></a>
-      <p style="margin-top:10px">Small, careful apps for Confluence Cloud.</p>
+      <p style="margin-top:10px">Small, careful apps for Confluence Cloud and Windows.</p>
     </div>
     <div>
-      <h4>Pages</h4>
-      <p><a href="../task-report/">All-Spaces Task Report</a></p>
-      <p><a href="../link-health/">Link Health &amp; Cleanup</a></p>
-      <p><a href="../query-bulk/">Query &amp; Bulk Actions</a></p>
-      <p><a href="../mermaid/">Mermaid by Kitefold</a></p>
-      <p><a href="../guides/">Confluence guides</a></p>
-      <p><a href="../guides/confluence-link-checker/">Free link checker</a></p>
-      <p><a href="../help/">Help and FAQ</a></p>
-      <p><a href="../support/">Support and service levels</a></p>
-      <p><a href="../privacy/">Privacy policy</a></p>
+      <h4>Apps</h4>
+      <p><a href="../task-report/">All-Spaces Task Report</a></p><p><a href="../link-health/">Link Health &amp; Cleanup</a></p><p><a href="../query-bulk/">Query &amp; Bulk Actions</a></p><p><a href="../mermaid/">Mermaid by Kitefold</a></p><p><a href="../shared-calendar/">Shared Calendar</a></p><p><a href="../kitelist/">Kitelist</a></p>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <p><a href="../guides/">Guides</a></p><p><a href="../guides/confluence-link-checker/">Free link checker</a></p><p><a href="../help/">Help and FAQ</a></p><p><a href="../support/">Support and service levels</a></p><p><a href="../privacy/">Privacy policy</a></p>
     </div>
     <div>
       <h4>Contact</h4>
       <p>Support: <a href="mailto:support@kitefold.app">support@kitefold.app</a></p>
       <p>General: <a href="mailto:hello@kitefold.app">hello@kitefold.app</a></p>
-      
     </div>
-    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Kitefold is not affiliated with or endorsed by Atlassian.</p>
+    <p class="legal">&copy; 2026 Kitefold. Kitefold is a sole trader business in the United Kingdom. Atlassian and Confluence are trademarks of Atlassian. Microsoft, Windows and Microsoft To Do are trademarks of the Microsoft group of companies. Kitefold is not affiliated with or endorsed by Atlassian or Microsoft.</p>
   </div>
 </footer>
 </body>
