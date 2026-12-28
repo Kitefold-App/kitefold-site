@@ -28,7 +28,7 @@
   <div class="wrap">
     <span class="eyebrow"><a href="../">Kitelist</a> · Privacy</span>
     <h1>Kitelist privacy policy</h1>
-    <p class="faint">Last updated 27 December 2026</p>
+    <p class="faint">Last updated 28 December 2026</p>
 
     <div class="note">
       <p><b>In short:</b> Kitelist keeps your lists and tasks on your PC, with what you write encrypted. When you sign in, it syncs them with Microsoft's To Do service in your Microsoft account. Kitefold runs no servers for Kitelist, the app has no analytics, tracking or adverts, and none of your tasks ever comes to us. Purchases go through the Microsoft Store, which doesn't tell us who you are.</p>
@@ -59,7 +59,8 @@
     <ul>
       <li><b>Your lists and tasks.</b> Kitelist keeps its copy in its own folder on your PC. What you write (list and group names, task titles, notes, steps, tags, and the names of smart lists, habits and templates) is encrypted with AES-256-GCM before it's saved. The key is kept in a file that Windows protects for your Windows account, so the copy can't be read on another PC or by another Windows user. Dates, ticks and similar details stay readable so the app can sort and count.</li>
       <li><b>Kept only on this PC:</b> smart lists, habits, templates, focus time, your theme, the mini window's place, and your settings.</li>
-      <li><b>Your sign-in.</b> The token that keeps you signed in is stored in Windows Credential Manager, not in a file. Kitelist never sees or stores your Microsoft password.</li>
+      <li><b>Files attached in To Do.</b> Kitelist keeps each file's name (encrypted), type and size, not the file. When you open a file, Kitelist fetches it from To Do into a temporary folder on your PC, marked as coming from the internet so Windows' usual protections apply; these copies are cleared after a day. <b>Save a copy</b> saves one where you choose.</li>
+      <li><b>Your sign-in.</b> The token that keeps you signed in is kept in a file in Kitelist's own folder, protected by Windows for your Windows account in the same way as the key, so uninstalling Kitelist removes it. Kitelist never sees or stores your Microsoft password.</li>
       <li><b>Backups and exports.</b> Backup files and CSV exports are saved where you choose (automatic backups go to <code>Documents\Kitelist Backups</code> unless you pick another folder). They aren't encrypted, so they can be opened on any PC; keep them somewhere private.</li>
     </ul>
 
@@ -68,7 +69,7 @@
     <h3>Signing in</h3>
     <p>If you choose to sign in, you do it on Microsoft's own sign-in page in your browser. Kitelist asks Microsoft for permission to read and change your To Do lists and tasks, to stay signed in, and to see your account's name and address so it can show who's signed in. It asks for nothing else: not your mail, contacts, files or calendar. You can remove the permission at any time from your Microsoft account (see <a href="#delete">Deleting your data</a>).</p>
     <h3>Syncing with To Do</h3>
-    <p>While you're signed in, Kitelist sends the changes you make to Microsoft's To Do service and reads the changes made there, using Microsoft's published interface (Microsoft Graph). Details To Do has no place for, such as tags, due times, list groups, task order and planned times, are saved with your tasks in your To Do data as hidden app data that To Do doesn't show, so they reach Kitelist on your other PCs. All of it stays in your Microsoft account. If you never sign in, nothing is sent.</p>
+    <p>While you're signed in, Kitelist sends the changes you make to Microsoft's To Do service and reads the changes made there, using Microsoft's published interface (Microsoft Graph). Details To Do has no place for, such as tags, due times, list groups, task order and planned times, are saved with your tasks in your To Do data as hidden app data that To Do doesn't show, so they reach Kitelist on your other PCs. When you move a task to another list, its attached files are copied to the new list in To Do. A task or list you delete is held for 8 seconds, so you can undo it, before the deletion is sent. All of it stays in your Microsoft account. If you never sign in, nothing is sent.</p>
     <h3>The Microsoft Store</h3>
     <p>Kitelist asks the Microsoft Store whether this copy is licensed and which extras you've bought, and opens the Store's own windows to buy and to rate the app. Payment is between you and Microsoft; we never see your card or payment details.</p>
     <h3>Crash reports</h3>
@@ -94,8 +95,8 @@
 
     <h2 id="delete">6. Deleting your data</h2>
     <ul>
-      <li><b>Sign out</b> (<b>Settings</b> → <b>Account and sync</b>) removes your sign-in from this PC. Your lists stay on the PC as local lists.</li>
-      <li><b>Uninstalling Kitelist</b> removes its folder, with its copy of your lists and its key. Backups stay where you saved them; delete them as you would any file.</li>
+      <li><b>Sign out</b> (<b>Settings</b> → <b>Account and sync</b>) removes your sign-in from this PC and asks about your lists: <b>Keep a copy</b> leaves them on the PC as local lists; <b>Remove from this PC</b> clears Kitelist's copy of them. Nothing is deleted in To Do.</li>
+      <li><b>Uninstalling Kitelist</b> removes its folder, with its copy of your lists, its key and your sign-in. Backups stay where you saved them; delete them as you would any file.</li>
       <li><b>Kitelist's permission</b> in your Microsoft account can be removed at <a href="https://account.live.com/consent/Manage" rel="noopener">account.live.com/consent/Manage</a>.</li>
       <li><b>Your tasks in To Do,</b> including Kitelist's hidden app data, are part of your Microsoft account. You can delete them in To Do, and Microsoft's <a href="https://account.microsoft.com/privacy" rel="noopener">privacy dashboard</a> covers your account's data.</li>
     </ul>

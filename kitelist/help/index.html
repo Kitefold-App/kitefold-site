@@ -65,7 +65,7 @@
       <li><b>Sign in in your browser.</b> Kitelist opens Microsoft's own sign-in page in your web browser. Your password goes only to Microsoft; Kitelist never sees it. When you're done, the browser hands the sign-in back to Kitelist on your PC (the address starts <code>http://localhost</code>), and you can close the tab.</li>
       <li><b>What it asks for.</b> Microsoft shows a page listing what Kitelist asks to use: your To Do lists and tasks, to read and change them; staying signed in, so you aren't asked every time; and your account's name and address, to show who's signed in. Nothing else: not your mail, files or calendar.</li>
       <li><b>“Unverified”.</b> Until Microsoft finishes checking Kitefold as the publisher, that page may call the app unverified. It's the same Kitelist. If you'd rather wait, choose <b>Use without signing in</b> and sign in later.</li>
-      <li><b>Signing out:</b> <b>Settings</b> → <b>Account and sync</b> → <b>Sign out</b>. Your lists and tasks stay on this PC as local lists, and Kitelist forgets the sign-in.</li>
+      <li><b>Signing out:</b> <b>Settings</b> → <b>Account and sync</b> → <b>Sign out</b> (also in the account menu at the foot of the sidebar). Kitelist forgets the sign-in and asks what to do with your lists here: <b>Keep a copy</b> leaves them on this PC as local lists; <b>Remove from this PC</b> clears Kitelist's copy. Either way nothing is deleted in To Do. Your habits, templates, smart lists and settings stay.</li>
     </ul>
 
     <h2 id="sync">3. Syncing with To Do</h2>
@@ -75,6 +75,8 @@
       <li><b>The first sync</b> brings lists in a few at a time; you can start using them as soon as they arrive.</li>
       <li><b>Offline:</b> everything works. Changes are saved on your PC and sent when you're back online. The line at the foot of the window says where things stand: “Synced just now”, “Offline · changes saved on this PC”, and so on.</li>
       <li><b>Changes on both sides:</b> for each detail of a task, the newest change wins. A task deleted on one side while it was changed on the other is kept, and marked so you can decide.</li>
+      <li><b>Files attached in To Do</b> show on the task with a paperclip, and in its details, each with <b>Open</b> and <b>Save a copy</b>. Kitelist fetches a file from To Do when you open it; files that could run a program (such as .exe or .bat) can only be saved, not opened. Moving a task to another list keeps its files. Adding files is done in To Do for now.</li>
+      <li><b>Undo:</b> after you delete a task or list, tick a task off or move one, a bar offers <b>Undo</b> for 8 seconds, and <b>Ctrl+Z</b> undoes the last of these until the next one. A deletion waits those 8 seconds before it goes to To Do, so an undo puts it back exactly, files and all.</li>
       <li><b>A change To Do won't take</b> is kept here with To Do's reason. The line at the foot of the window says so; click it for <b>Try again</b> or <b>Discard</b>.</li>
       <li><b>What To Do doesn't show.</b> To Do has no place for things like tags, due times, list groups or task order. Kitelist keeps them with your tasks in Microsoft's To Do service, as hidden app data that To Do doesn't show, so they reach Kitelist on your other PCs. Some things stay on this PC only: smart lists, habits, templates, focus time, the theme, and the mini window's place.</li>
     </ul>
@@ -127,7 +129,7 @@
       <li><b>Backup files aren't encrypted</b>, so they open on any PC. Keep them somewhere private.</li>
       <li><b>Restore:</b> <b>Merge</b> adds what isn't here already; <b>Replace</b> swaps everything, and only while you're signed out, so a restore can never delete anything in To Do. A file with anything wrong in it changes nothing.</li>
       <li><b>Export to CSV</b> gives a spreadsheet of your tasks.</li>
-      <li><b>Uninstalling removes Kitelist's copy of your lists from this PC.</b> Windows doesn't let an app warn you first, so back up before you uninstall. Your backups stay in their folder, and while Microsoft's service runs, your tasks are still in To Do.</li>
+      <li><b>Uninstalling removes Kitelist's copy of your lists, and your sign-in, from this PC.</b> Windows doesn't let an app warn you first, so back up before you uninstall. Your backups stay in their folder, and while Microsoft's service runs, your tasks are still in To Do.</li>
     </ul>
 
     <h2 id="shared">9. Shared lists</h2>
@@ -148,6 +150,7 @@
     <h2 id="keys">12. Keyboard shortcuts</h2>
     <ul>
       <li><b>Ctrl+N</b> goes to the add box, in the main window and the mini window.</li>
+      <li><b>Ctrl+Z</b> undoes your last delete, tick or move (while you're typing in a box, it undoes the typing instead).</li>
       <li><b>Ctrl+F</b> (or <b>Ctrl+E</b>) goes to search; <b>Esc</b> clears it.</li>
       <li><b>Ctrl+Shift+M</b> opens the mini window.</li>
       <li><b>Alt+↑</b> and <b>Alt+↓</b> move a task, list or habit up or down. In the calendar, <b>Alt</b> and the arrow keys move a planned task, and with <b>Shift</b> change its length.</li>
@@ -169,7 +172,7 @@
     <h2 id="data">15. Your data</h2>
     <ul>
       <li><b>Kitefold receives none of your tasks.</b> There are no Kitefold servers for Kitelist, and no analytics or tracking.</li>
-      <li><b>On your PC,</b> what you write is encrypted before it's saved, with a key Windows protects for your Windows account. Your sign-in is kept in Windows Credential Manager.</li>
+      <li><b>On your PC,</b> what you write is encrypted before it's saved, with a key Windows protects for your Windows account. Your sign-in is kept in Kitelist's own folder, protected the same way, so uninstalling removes it too.</li>
       <li><b>To Microsoft:</b> your sign-in, and your tasks to and from To Do. Purchases go through the Microsoft Store.</li>
     </ul>
     <p>The full details are in the <a href="../privacy/">Kitelist privacy policy</a>.</p>
@@ -193,7 +196,12 @@
 
     <details>
       <summary>What about files attached to tasks?</summary>
-      <p>Kitelist doesn't show files attached to tasks in To Do in this first version; they stay in To Do. Save any you need before the To Do apps close.</p>
+      <p>Files attached in To Do show on the task and open from there, and moving a task keeps them. Adding new files is done in To Do for now. The files themselves stay in Microsoft's To Do service, so save any you need to keep with <b>Save a copy</b> before that service closes.</p>
+    </details>
+
+    <details>
+      <summary>Does Kitelist use open-source software?</summary>
+      <p>Yes, with thanks. <b>Settings</b> → <b>About</b> → <b>Open-source licences</b> lists every open-source package built into Kitelist, with its licence.</p>
     </details>
 
     <details>
